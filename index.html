@@ -1,0 +1,1312 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Casa de Vidro Eventos — salão de festas de frente para o mar em Ponta Negra, Maricá - RJ. Casamentos, aniversários e confraternizações, com casa para hospedagem." />
+    <link rel="icon" href="data:," />
+    <title>Casa de Vidro Eventos — Ponta Negra, Maricá</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --cream: #f7f1e3;
+        --cream-2: #efe5cf;
+        --paper: #fffdf7;
+        --ink: #22303c;
+        --ink-soft: #55636e;
+        --navy: #14365c;
+        --navy-deep: #0d2743;
+        --sea: #1e7d8c;
+        --sea-soft: #dceef0;
+        --sand: #d9c49a;
+        --gold: #b98d4f;
+        --wa: #1faa55;
+        --wa-dark: #128c46;
+        --line: rgba(20, 54, 92, .16);
+        --card-shadow: 0 10px 30px rgba(13, 39, 67, .12);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --cream: #0d1b29;
+          --cream-2: #122636;
+          --paper: #132a3f;
+          --ink: #eef3f6;
+          --ink-soft: #a9bcc9;
+          --navy: #7fb2dd;
+          --navy-deep: #dcebf7;
+          --sea: #57b7c6;
+          --sea-soft: #17384a;
+          --sand: #8a744e;
+          --gold: #d3a961;
+          --line: rgba(160, 200, 230, .22);
+          --card-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; animation: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Jost", system-ui, sans-serif;
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      img { display: block; max-width: 100%; }
+      h1, h2, h3, .display { font-family: "Marcellus", Georgia, serif; font-weight: 400; letter-spacing: .01em; }
+      a { color: var(--sea); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+      section { padding: 56px 0; }
+      .section-head { max-width: 640px; margin-bottom: 28px; }
+      .section-head h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); color: var(--navy-deep); margin: 0 0 8px; }
+      .section-head p { margin: 0; color: var(--ink-soft); font-size: 1.05rem; }
+      .rule { width: 56px; height: 3px; border-radius: 2px; background: var(--gold); margin-bottom: 14px; }
+
+      /* ---------- Capa ---------- */
+      .hero {
+        position: relative;
+        min-height: 92svh;
+        display: flex;
+        align-items: flex-end;
+        color: #fff;
+        isolation: isolate;
+      }
+      .hero-bg { position: absolute; inset: 0; z-index: -2; }
+      .hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+      .hero::after {
+        content: "";
+        position: absolute; inset: 0; z-index: -1;
+        background: linear-gradient(180deg, rgba(9, 30, 52, .28) 0%, rgba(9, 30, 52, .05) 38%, rgba(9, 30, 52, .78) 100%);
+      }
+      .hero-inner { width: 100%; padding: 96px 0 44px; text-align: center; }
+      .hero-logo {
+        width: 118px; height: 118px; border-radius: 50%;
+        object-fit: cover; margin: 0 auto 16px;
+        border: 3px solid rgba(255, 255, 255, .85);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, .35);
+        background: #f3ead6;
+      }
+      .hero h1 { font-size: clamp(2.1rem, 8vw, 3.6rem); margin: 0 0 6px; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+      .hero .place { font-size: clamp(.95rem, 3.4vw, 1.1rem); letter-spacing: .22em; text-transform: uppercase; margin: 0 0 14px; color: #ffe9bd; }
+      .hero .tagline { max-width: 520px; margin: 0 auto 26px; font-size: clamp(1.02rem, 4vw, 1.2rem); font-weight: 300; text-shadow: 0 1px 10px rgba(0,0,0,.4); }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 52px; padding: 12px 24px; border-radius: 999px;
+        font-family: "Jost", sans-serif; font-size: 1.02rem; font-weight: 600;
+        text-decoration: none; border: 0; cursor: pointer;
+        transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 10px 24px rgba(18, 140, 70, .35); }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-ghost { background: rgba(255,255,255,.14); color: #fff; border: 1.5px solid rgba(255,255,255,.75); backdrop-filter: blur(4px); }
+      .btn-ghost:hover { background: rgba(255,255,255,.26); }
+      .btn-navy { background: var(--navy); color: #fff; }
+      @media (prefers-color-scheme: dark) { .btn-navy { background: #1d4e79; } }
+      .btn-navy:hover { filter: brightness(1.12); }
+      .btn svg { flex: none; }
+
+      /* ---------- Faixa de ofertas (dias de semana) ---------- */
+      .promo-banner {
+        background: linear-gradient(120deg, #f6b73c 0%, #f39c2c 55%, #eda22a 100%);
+        color: #0d2743;
+        padding: 26px 0;
+        box-shadow: inset 0 -1px 0 rgba(13, 39, 67, .18), 0 6px 18px rgba(237, 162, 42, .35);
+      }
+      .promo-inner {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+        gap: 14px 26px; text-align: center;
+      }
+      @media (min-width: 860px) { .promo-inner { text-align: left; justify-content: space-between; } }
+      .promo-text { max-width: 680px; }
+      .promo-text .promo-title {
+        font-family: "Marcellus", Georgia, serif;
+        font-size: clamp(1.35rem, 4.6vw, 1.8rem);
+        margin: 0 0 4px; line-height: 1.2; color: #0d2743;
+      }
+      .promo-text p { margin: 0; font-size: 1.02rem; font-weight: 500; color: #3d2c07; }
+      .promo-text p strong { color: #0d2743; }
+      .btn-promo {
+        background: #0d2743; color: #ffe9bd;
+        box-shadow: 0 10px 22px rgba(13, 39, 67, .35);
+        flex: none;
+      }
+      .btn-promo:hover { background: #14365c; }
+
+      /* ---------- Escolha da festa ---------- */
+      .chooser { background: var(--paper); border-bottom: 1px solid var(--line); padding-top: 44px; }
+      .chooser h2 { text-align: center; font-size: clamp(1.5rem, 5vw, 2rem); color: var(--navy-deep); margin: 0 0 6px; }
+      .chooser .sub { text-align: center; color: var(--ink-soft); margin: 0 auto 22px; max-width: 480px; }
+      .party-tabs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 24px; }
+      .party-tab {
+        min-height: 48px; padding: 10px 22px; border-radius: 999px; cursor: pointer;
+        font-family: "Jost", sans-serif; font-size: 1rem; font-weight: 500;
+        background: transparent; color: var(--navy); border: 1.5px solid var(--navy);
+        transition: background .15s ease, color .15s ease;
+      }
+      .party-tab[aria-selected="true"] { background: var(--navy); color: #fff; }
+      .party-panel { max-width: 860px; margin: 0 auto; }
+      .party-photo { border-radius: var(--radius); overflow: hidden; box-shadow: var(--card-shadow); aspect-ratio: 16 / 10; background: var(--sea-soft); }
+      .party-photo img { width: 100%; height: 100%; object-fit: cover; }
+      .party-photo[hidden] { display: none; }
+      .party-subtabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 18px; }
+      .party-subtabs[hidden] { display: none; }
+      .party-subtab {
+        min-height: 42px; padding: 8px 20px; border-radius: 999px; cursor: pointer;
+        font-family: "Jost", sans-serif; font-size: .95rem; font-weight: 500;
+        background: transparent; color: var(--sea); border: 1.5px solid var(--sea);
+        transition: background .15s ease, color .15s ease;
+      }
+      .party-subtab[aria-selected="true"] { background: var(--sea); color: #fff; }
+      .party-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .party-gallery[hidden] { display: none; }
+      @media (min-width: 700px) { .party-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      .party-gallery figure { margin: 0; border-radius: 14px; overflow: hidden; position: relative; cursor: zoom-in; background: var(--sea-soft); box-shadow: var(--card-shadow); }
+      .party-gallery img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+      .party-gallery figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0;
+        padding: 22px 12px 9px; font-size: .85rem; color: #fff;
+        background: linear-gradient(180deg, transparent, rgba(9, 30, 52, .72));
+      }
+      .party-text { text-align: center; padding: 22px 6px 4px; }
+      .party-text h3 { font-size: 1.45rem; color: var(--navy-deep); margin: 0 0 8px; }
+      .party-text p { color: var(--ink-soft); max-width: 560px; margin: 0 auto 20px; }
+
+      /* ---------- Atrativos ---------- */
+      .highlights { padding: 40px 0 8px; }
+      .highlights ul {
+        list-style: none; margin: 0; padding: 0;
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+      }
+      @media (min-width: 760px) { .highlights ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      .highlights li {
+        display: flex; align-items: center; gap: 12px; min-width: 0; overflow-wrap: anywhere;
+        background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+        padding: 14px 16px; font-weight: 500; color: var(--navy-deep);
+      }
+      .highlights .ic {
+        flex: none; width: 42px; height: 42px; border-radius: 50%;
+        background: var(--sea-soft); color: var(--sea);
+        display: grid; place-items: center;
+      }
+
+      /* ---------- Ambientes ---------- */
+      .space-block { margin-bottom: 52px; }
+      .space-block:last-child { margin-bottom: 0; }
+      .space-info h3 { font-size: clamp(1.4rem, 4.5vw, 1.8rem); color: var(--navy-deep); margin: 0 0 8px; }
+      .space-info p { color: var(--ink-soft); margin: 0 0 14px; max-width: 620px; }
+      .feat { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+      .feat li {
+        background: var(--sea-soft); color: var(--navy-deep);
+        border-radius: 999px; padding: 7px 14px; font-size: .93rem; font-weight: 500;
+      }
+      .photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .photo-grid figure { margin: 0; border-radius: 14px; overflow: hidden; position: relative; cursor: zoom-in; background: var(--sea-soft); }
+      .photo-grid figure:first-child { grid-column: 1 / -1; }
+      .photo-grid img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+      .photo-grid figure:first-child img { aspect-ratio: 16 / 10; }
+      .photo-grid figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0;
+        padding: 22px 12px 9px; font-size: .85rem; color: #fff;
+        background: linear-gradient(180deg, transparent, rgba(9, 30, 52, .72));
+      }
+      .photo-grid figure.vid { cursor: default; }
+      .photo-grid video { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; display: block; background: #000; }
+      .photo-grid figure.vid figcaption { pointer-events: none; }
+      @media (min-width: 860px) {
+        .space-block { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 34px; align-items: start; }
+        .space-block.flip .space-info { order: 2; }
+        .photo-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+
+      /* ---------- Galeria ---------- */
+      .gallery-sec { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      @media (min-width: 700px) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      @media (min-width: 1020px) { .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      .gallery figure { margin: 0; border-radius: 14px; overflow: hidden; position: relative; cursor: zoom-in; background: var(--sea-soft); }
+      .gallery img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 1 / 1; }
+      .gallery figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0;
+        padding: 20px 11px 8px; font-size: .82rem; color: #fff;
+        background: linear-gradient(180deg, transparent, rgba(9, 30, 52, .72));
+      }
+
+      /* ---------- Quem recebe ---------- */
+      .hosts { display: grid; gap: 16px; }
+      @media (min-width: 700px) { .hosts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+      .host-card {
+        background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px; box-shadow: var(--card-shadow);
+        display: flex; gap: 18px; align-items: flex-start;
+      }
+      .host-avatar {
+        flex: none; width: 62px; height: 62px; border-radius: 50%;
+        background: var(--navy); color: #fff; display: grid; place-items: center;
+        font-family: "Marcellus", serif; font-size: 1.5rem;
+      }
+      @media (prefers-color-scheme: dark) { .host-avatar { background: #1d4e79; } }
+      .host-card h3 { margin: 2px 0 4px; font-size: 1.3rem; color: var(--navy-deep); }
+      .host-card .role { color: var(--sea); font-weight: 600; font-size: .9rem; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 8px; }
+      .host-card p { margin: 0; color: var(--ink-soft); }
+
+      /* ---------- Avaliações ---------- */
+      .reviews-sec { background: var(--navy-deep); color: #eef3f6; }
+      @media (prefers-color-scheme: dark) { .reviews-sec { background: #0a1a29; } }
+      .reviews-sec .section-head h2 { color: #fff; }
+      .reviews-sec .section-head p { color: #b9cbda; }
+      .rating-badge {
+        display: inline-flex; align-items: center; gap: 12px;
+        background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .22);
+        border-radius: 999px; padding: 10px 20px 10px 14px; margin-bottom: 26px;
+      }
+      .rating-badge .score { font-family: "Marcellus", serif; font-size: 1.7rem; line-height: 1; }
+      .stars { color: #f5b93f; letter-spacing: 2px; font-size: 1.05rem; }
+      .rating-badge .src { color: #b9cbda; font-size: .92rem; }
+      .reviews { display: grid; gap: 14px; }
+      @media (min-width: 700px) { .reviews { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+      .review {
+        background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .16);
+        border-radius: var(--radius); padding: 22px;
+      }
+      .review .stars { font-size: .95rem; }
+      .review blockquote { margin: 10px 0 14px; font-size: 1.02rem; font-weight: 300; }
+      .review footer { display: flex; align-items: center; gap: 10px; color: #b9cbda; font-size: .92rem; }
+      .review .initial {
+        width: 36px; height: 36px; border-radius: 50%; flex: none;
+        background: var(--sea); color: #fff; display: grid; place-items: center;
+        font-family: "Marcellus", serif;
+      }
+
+      /* ---------- Convite ---------- */
+      .invite-grid { display: grid; gap: 26px; }
+      @media (min-width: 900px) { .invite-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
+      .form-card {
+        background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px; box-shadow: var(--card-shadow);
+      }
+      .field { margin-bottom: 18px; }
+      .field label { display: block; font-weight: 600; color: var(--navy-deep); margin-bottom: 8px; font-size: .98rem; }
+      .field input[type="text"], .field input[type="date"], .field input[type="number"] {
+        width: 100%; min-height: 50px; padding: 11px 14px;
+        border: 1.5px solid var(--line); border-radius: 12px;
+        font-family: "Jost", sans-serif; font-size: 1rem; color: var(--ink);
+        background: var(--cream); color-scheme: light dark;
+      }
+      .field input:focus { outline: 2px solid var(--sea); outline-offset: 1px; border-color: var(--sea); }
+      .type-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+      .type-pill {
+        min-height: 46px; padding: 9px 18px; border-radius: 999px; cursor: pointer;
+        font-family: "Jost", sans-serif; font-size: .97rem; font-weight: 500;
+        background: transparent; color: var(--navy); border: 1.5px solid var(--navy);
+      }
+      .type-pill[aria-pressed="true"] { background: var(--navy); color: #fff; }
+      .form-note { color: var(--ink-soft); font-size: .92rem; margin: 4px 0 18px; }
+      .weekday-note {
+        display: flex; align-items: center; gap: 10px;
+        background: #fdf0d3; color: #6b4a08;
+        border: 1px solid #e8c268; border-radius: 12px;
+        padding: 12px 14px; font-size: .95rem; font-weight: 500;
+        margin: 0 0 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        .weekday-note { background: #3a2c10; color: #f3d68a; border-color: #8a6a24; }
+      }
+      .weekday-note svg { flex: none; }
+      .btn-full { width: 100%; }
+
+      .invite-preview {
+        background: #fffdf7; color: #22303c;
+        border-radius: 10px; padding: 10px;
+        background-image: linear-gradient(#fffdf7, #fffdf7);
+        box-shadow: var(--card-shadow);
+        position: relative; overflow: hidden;
+      }
+      .invite-frame {
+        border: 1.5px solid #b98d4f; border-radius: 6px;
+        outline: 1px solid rgba(185, 141, 79, .45); outline-offset: 5px;
+        margin: 8px; padding: 34px 22px 30px; text-align: center;
+        background:
+          radial-gradient(ellipse 120px 60px at 8% 0%, rgba(30, 125, 140, .10), transparent),
+          radial-gradient(ellipse 120px 60px at 92% 100%, rgba(30, 125, 140, .10), transparent),
+          #fffdf7;
+      }
+      .invite-frame .mini-logo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; margin: 0 auto 10px; border: 1px solid rgba(185,141,79,.5); }
+      .invite-frame .house { font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: #14365c; margin: 0 0 4px; }
+      .invite-frame .kind { font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: #b98d4f; margin: 0 0 14px; }
+      .invite-frame .names {
+        font-family: "Marcellus", serif; font-size: clamp(1.5rem, 6vw, 2rem);
+        color: #0d2743; margin: 0 0 6px; line-height: 1.25; min-height: 1.2em;
+      }
+      .invite-frame .invite-line { color: #55636e; font-weight: 300; margin: 0 0 16px; }
+      .invite-frame .divider { display: flex; align-items: center; gap: 10px; justify-content: center; margin: 0 auto 16px; max-width: 240px; }
+      .invite-frame .divider::before, .invite-frame .divider::after { content: ""; height: 1px; flex: 1; background: #d9c49a; }
+      .invite-frame .divider span { color: #b98d4f; font-size: .8rem; }
+      .invite-frame .when { font-family: "Marcellus", serif; font-size: 1.15rem; color: #14365c; margin: 0 0 4px; text-transform: capitalize; }
+      .invite-frame .where { color: #55636e; margin: 0 0 4px; font-size: .97rem; }
+      .invite-frame .guests { color: #55636e; font-size: .92rem; margin: 0; }
+
+      /* ---------- Localização ---------- */
+      .contact-sec { background: var(--paper); border-top: 1px solid var(--line); }
+      .contact-grid { display: grid; gap: 22px; }
+      @media (min-width: 800px) { .contact-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
+      .contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+      .contact-list li { display: flex; gap: 14px; align-items: flex-start; }
+      .contact-list .ic {
+        flex: none; width: 44px; height: 44px; border-radius: 50%;
+        background: var(--sea-soft); color: var(--sea); display: grid; place-items: center;
+      }
+      .contact-list strong { display: block; color: var(--navy-deep); font-size: 1.02rem; }
+      .contact-list span, .contact-list a { color: var(--ink-soft); text-decoration: none; }
+      .contact-list a:hover { text-decoration: underline; }
+      .map-card {
+        border-radius: var(--radius); overflow: hidden; box-shadow: var(--card-shadow);
+        position: relative; min-height: 260px; background: var(--sea-soft);
+      }
+      .map-card img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+      .map-card .map-cta {
+        position: absolute; left: 16px; bottom: 16px; right: 16px;
+        display: flex; flex-wrap: wrap; gap: 10px;
+      }
+      .map-card.wide { grid-column: 1 / -1; min-height: 300px; }
+
+      footer.site {
+        padding: 30px 0 calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        text-align: center; color: var(--ink-soft); font-size: .92rem;
+      }
+      footer.site .foot-logo { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; margin: 0 auto 10px; }
+      footer.site p { margin: 3px 0; }
+
+      /* ---------- Área do dono ---------- */
+      .owner-area {
+        margin: 26px auto 0; max-width: 460px; padding: 16px 18px 0;
+        border-top: 1px solid var(--sea-soft);
+      }
+      .owner-toggle {
+        background: none; border: 0; padding: 8px 12px; cursor: pointer;
+        font-family: "Jost", sans-serif; font-size: .82rem; font-weight: 500;
+        color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px;
+      }
+      .owner-toggle:hover { color: var(--sea); }
+      .owner-panel { padding: 10px 0 4px; }
+      .owner-panel[hidden] { display: none; }
+      .owner-panel p { margin: 0 0 14px; font-size: .88rem; color: var(--ink-soft); }
+      .btn-owner {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-height: 42px; padding: 9px 20px; border-radius: 999px;
+        font-family: "Jost", sans-serif; font-size: .92rem; font-weight: 600;
+        text-decoration: none; color: var(--sea);
+        border: 1.5px solid var(--sea); background: transparent;
+        transition: background .15s ease, color .15s ease;
+      }
+      .btn-owner:hover { background: var(--sea); color: #fff; }
+      .owner-periods { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 10px; }
+      .owner-periods .btn-owner { padding: 9px 16px; }
+      .owner-login { display: grid; gap: 12px; max-width: 300px; margin: 0 auto; text-align: left; }
+      .owner-login[hidden] { display: none; }
+      .owner-content[hidden] { display: none; }
+      .owner-field label { display: block; font-weight: 600; color: var(--navy-deep); margin-bottom: 5px; font-size: .9rem; }
+      .owner-field input {
+        width: 100%; min-height: 46px; padding: 10px 13px;
+        border: 1.5px solid var(--line); border-radius: 12px;
+        font-family: "Jost", sans-serif; font-size: 1rem; color: var(--ink);
+        background: var(--paper); color-scheme: light dark;
+      }
+      .owner-field input:focus { outline: 2px solid var(--sea); outline-offset: 1px; border-color: var(--sea); }
+      .owner-error { margin: 0 !important; font-size: .88rem !important; font-weight: 500; color: #b42318 !important; text-align: center; }
+      @media (prefers-color-scheme: dark) { .owner-error { color: #ff9d94 !important; } }
+      .owner-error[hidden] { display: none; }
+      .owner-enter { width: 100%; cursor: pointer; }
+
+      /* ---------- WhatsApp flutuante ---------- */
+      .wa-float {
+        position: fixed; right: 18px; z-index: 60;
+        bottom: calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        width: 60px; height: 60px; border-radius: 50%;
+        background: var(--wa); color: #fff; display: grid; place-items: center;
+        box-shadow: 0 12px 28px rgba(18, 140, 70, .45);
+        text-decoration: none;
+      }
+      .wa-float:hover { background: var(--wa-dark); }
+
+      /* ---------- Lightbox ---------- */
+      .lightbox {
+        position: fixed; inset: 0; z-index: 100; display: none;
+        background: rgba(6, 20, 34, .94); color: #fff;
+        flex-direction: column; align-items: center; justify-content: center;
+        padding: 20px;
+      }
+      .lightbox.open { display: flex; }
+      .lightbox img { max-width: 100%; max-height: 78vh; border-radius: 10px; object-fit: contain; }
+      .lightbox p { margin: 14px 0 0; font-size: 1rem; text-align: center; }
+      .lb-btn {
+        position: absolute; min-width: 48px; min-height: 48px; border-radius: 50%;
+        background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.35);
+        font-size: 1.3rem; cursor: pointer; display: grid; place-items: center;
+      }
+      .lb-close { top: calc(14px + env(safe-area-inset-top, 0px)); right: 14px; }
+      .lb-prev { left: 12px; top: 50%; transform: translateY(-50%); }
+      .lb-next { right: 12px; top: 50%; transform: translateY(-50%); }
+    </style>
+  </head>
+  <body>
+    <!-- ============ CAPA ============ -->
+    <header class="hero">
+      <div class="hero-bg"><img src="assets/foto34.jpg" alt="Piscina da Casa de Vidro Eventos com guarda-corpo de vidro, a sauna ao lado e o pôr do sol sobre o mar de Ponta Negra" /></div>
+      <div class="wrap hero-inner">
+        <img class="hero-logo" src="assets/logo.png" alt="Logo da Casa de Vidro Eventos" />
+        <h1>Casa de Vidro Eventos</h1>
+        <p class="place">Ponta Negra · Maricá · RJ</p>
+        <p class="tagline">Sua festa de frente para o mar: dois salões, piscina, jardim e uma casa inteira para receber quem você ama — e ficar para dormir.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/5521970053817?text=Ol%C3%A1!%20Quero%20pedir%20um%20or%C3%A7amento%20para%20um%20evento%20na%20Casa%20de%20Vidro%20Eventos." target="_blank" rel="noopener">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+            Pedir orçamento no WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#espaco">Ver o espaço</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ OFERTAS PARA DIAS DE SEMANA ============ -->
+    <div class="promo-banner" role="region" aria-label="Ofertas especiais para dias de semana">
+      <div class="wrap promo-inner">
+        <div class="promo-text">
+          <p class="promo-title">Ofertas especiais para festas em dias de semana!</p>
+          <p>De <strong>segunda a quinta</strong>, condições especiais para a sua data — chama no WhatsApp e consulte.</p>
+        </div>
+        <a class="btn btn-promo" href="https://wa.me/5521970053817?text=Ol%C3%A1!%20Quero%20saber%20as%20condi%C3%A7%C3%B5es%20especiais%20para%20festas%20em%20dias%20de%20semana%20(segunda%20a%20quinta)%20na%20Casa%20de%20Vidro%20Eventos." target="_blank" rel="noopener">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+          Consultar condições
+        </a>
+      </div>
+    </div>
+
+    <!-- ============ ESCOLHA DO TIPO DE FESTA ============ -->
+    <section class="chooser" id="festas">
+      <div class="wrap">
+        <h2>Qual é a sua festa?</h2>
+        <p class="sub">Escolha o tipo de evento e veja a casa pelo ângulo dele.</p>
+        <div class="party-tabs" role="tablist" aria-label="Tipo de festa">
+          <button class="party-tab" role="tab" aria-selected="true" data-party="casamento" type="button">Casamento</button>
+          <button class="party-tab" role="tab" aria-selected="false" data-party="aniversario" type="button">Aniversário</button>
+          <button class="party-tab" role="tab" aria-selected="false" data-party="confraternizacao" type="button">Confraternização</button>
+        </div>
+        <div class="party-panel">
+          <div class="party-subtabs" id="partySubtabs" role="tablist" aria-label="Aniversário: adulto ou infantil" hidden>
+            <button class="party-subtab" role="tab" data-sub="adulto" aria-selected="true" type="button">Adulto</button>
+            <button class="party-subtab" role="tab" data-sub="infantil" aria-selected="false" type="button">Infantil</button>
+          </div>
+          <div class="party-photo" id="partyPhoto"><img id="partyImg" src="assets/foto23.jpg" alt="Mesa de casamento em azul e branco no salão fechado" /></div>
+          <div class="party-gallery" id="partyGallery" hidden></div>
+          <div class="party-text">
+            <h3 id="partyTitle">Casamento</h3>
+            <p id="partyDesc">Diga “sim” com o mar de testemunha. A recepção acontece no salão fechado climatizado, a noiva se arruma na casa — maquiagem, fotos e calma — e depois da festa é só ficar e dormir, sem pressa de ir embora.</p>
+            <button class="btn btn-navy" id="partyCta" type="button">Quero essa festa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ATRATIVOS ============ -->
+    <div class="highlights">
+      <div class="wrap">
+        <ul>
+          <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 17c2 0 2 1.6 4 1.6S8 17 10 17s2 1.6 4 1.6 2-1.6 4-1.6 2 1.6 4 1.6M2 12c2 0 2 1.6 4 1.6S8 12 10 12s2 1.6 4 1.6 2-1.6 4-1.6 2 1.6 4 1.6M7 8a5 5 0 0 1 10 0"/></svg></span>De frente para o mar</li>
+          <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4v13M20 4v13M4 10h16M8.5 4v13M15.5 4v13M2 20c1.7 0 1.7 1.3 3.4 1.3S7 20 8.7 20s1.7 1.3 3.3 1.3 1.7-1.3 3.4-1.3 1.7 1.3 3.3 1.3S20.3 20 22 20"/></svg></span>Piscina com sauna</li>
+          <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18M3.5 9h17M3.5 15h17"/></svg></span>Campo de areia para futevôlei</li>
+          <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V9l8-5 8 5v11M4 20h16M10 20v-5h4v5"/></svg></span>Casa para se hospedar</li>
+          <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span>Salão fechado climatizado</li>
+          <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><path d="M12 11.4V15l2.6 4M12 15l-2.6 4M8.6 13.5H4.8M19.2 13.5h-3.8"/></svg></span>Banheiros com acessibilidade</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ O ESPAÇO ============ -->
+    <section id="espaco">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="rule"></div>
+          <h2>Três ambientes, uma festa só</h2>
+          <p>A Casa de Vidro reúne salão aberto, salão fechado e uma casa completa no mesmo endereço, de frente para a praia de Ponta Negra. Você escolhe como montar o seu dia — e combina os espaços do seu jeito.</p>
+        </div>
+
+        <article class="space-block">
+          <div class="space-info">
+            <h3>Salão aberto</h3>
+            <p>O salão aberto é a parte coberta da casa, onde ficam a churrasqueira e a área gourmet — e ali também comporta fazer uma festa completa, com todo mundo reunido em volta do churrasco. É um salão por si só: dá para montar as mesas, receber os convidados e comemorar sem precisar de outro espaço. Ao redor ficam o pergolado, o gramado para as fotos, a piscina olhando para o mar e o campo de areia para a turma do futevôlei. É o cenário das festas de dia — e dos fins de tarde mais bonitos.</p>
+            <ul class="feat">
+              <li>Área coberta que comporta uma festa completa</li>
+              <li>Churrasqueira</li>
+              <li>Área gourmet com bancada de granito</li>
+              <li>Pergolado e jardim</li>
+              <li>Piscina com sauna de frente para o mar</li>
+              <li>Campo de areia</li>
+              <li>Banheiros com acessibilidade (Sr. e Sra.)</li>
+            </ul>
+          </div>
+          <div class="photo-grid">
+            <figure data-full="assets/foto01.jpg" data-cap="Pergolado e jardim"><img src="assets/foto01.jpg" alt="Pergolado de madeira com bancos em jardim gramado" loading="lazy" /><figcaption>Pergolado e jardim</figcaption></figure>
+            <figure data-full="assets/foto08.jpg" data-cap="Churrasqueira da área gourmet, no salão aberto"><img src="assets/foto08.jpg" alt="Churrasqueira embutida e fogão da área gourmet" loading="lazy" /><figcaption>Churrasqueira da área gourmet</figcaption></figure>
+            <figure data-full="assets/foto02.jpg" data-cap="Campo de areia para futevôlei"><img src="assets/foto02.jpg" alt="Campo de areia com rede, cercado de gramado" loading="lazy" /><figcaption>Campo de areia</figcaption></figure>
+            <figure data-full="assets/foto20.jpg" data-cap="Piscina com espreguiçadeiras de frente para o mar"><img src="assets/foto20.jpg" alt="Piscina com espreguiçadeiras brancas e o mar ao fundo" loading="lazy" /><figcaption>Piscina de frente para o mar</figcaption></figure>
+            <figure data-full="assets/foto33.jpg" data-cap="Jardim com gramado, caminho de pedras, campo de areia e piscina ao fundo"><img src="assets/foto33.jpg" alt="Jardim gramado com caminho de pedras, campo de areia e a piscina ao fundo" loading="lazy" /><figcaption>Jardim e campo de areia</figcaption></figure>
+            <figure data-full="assets/foto46.jpg" data-cap="Festa de 15 anos em azul e dourado na área externa"><img src="assets/foto46.jpg" alt="Festa de 15 anos decorada em azul e dourado na área externa" loading="lazy" /><figcaption>Festa de 15 anos na área externa</figcaption></figure>
+            <figure data-full="assets/foto48.jpg" data-cap="Mesa do bolo da festa de 15 anos, em azul e dourado"><img src="assets/foto48.jpg" alt="Mesa do bolo da festa de 15 anos decorada em azul e dourado" loading="lazy" /><figcaption>Mesa do bolo da festa de 15 anos</figcaption></figure>
+            <figure data-full="assets/foto51.jpg" data-cap="Balanço com guirlanda de flores brancas no jardim"><img src="assets/foto51.jpg" alt="Balanço de madeira com guirlanda de flores brancas no jardim" loading="lazy" /><figcaption>Balanço com flores brancas</figcaption></figure>
+            <figure data-full="assets/foto63.jpg" data-cap="Piscina e pátio de pedra vistos do jardim, sem evento montado"><img src="assets/foto63.jpg" alt="Piscina com pátio de pedra e guarda-corpo de vidro, vista do caminho do jardim" loading="lazy" /><figcaption>Piscina vista do jardim</figcaption></figure>
+            <figure data-full="assets/foto64.jpg" data-cap="Pátio de pedra com a piscina e o gramado, sem evento montado"><img src="assets/foto64.jpg" alt="Pátio de pedra ao lado da piscina, com o gramado ao fundo" loading="lazy" /><figcaption>Pátio de pedra, piscina e gramado</figcaption></figure>
+            <figure data-full="assets/foto65.jpg" data-cap="Gramado com o campo de areia, sem evento montado"><img src="assets/foto65.jpg" alt="Gramado com o campo de areia de futevôlei ao fundo" loading="lazy" /><figcaption>Gramado e campo de areia</figcaption></figure>
+            <figure data-full="assets/foto67.jpg" data-cap="Jardim com caminho de pedras, sem evento montado"><img src="assets/foto67.jpg" alt="Jardim gramado com caminho de pedras e plantas" loading="lazy" /><figcaption>Jardim com caminho de pedras</figcaption></figure>
+            <figure data-full="assets/foto68.jpg" data-cap="Jardim com caminho de pedras e vista para o mar"><img src="assets/foto68.jpg" alt="Jardim com caminho de pedras e o mar de Ponta Negra ao fundo" loading="lazy" /><figcaption>Jardim com vista para o mar</figcaption></figure>
+            <figure data-full="assets/foto69.jpg" data-cap="Gramado lateral da área externa, sem evento montado"><img src="assets/foto69.jpg" alt="Gramado lateral da área externa da casa" loading="lazy" /><figcaption>Gramado lateral</figcaption></figure>
+            <figure data-full="assets/foto70.jpg" data-cap="Área gourmet interna, com balcão e bar de apoio"><img src="assets/foto70.jpg" alt="Área gourmet interna com piso de pedra, balcão e bar de apoio" loading="lazy" /><figcaption>Área gourmet com balcão e bar</figcaption></figure>
+            <figure data-full="assets/foto78.jpg" data-cap="Piscina com margaridas infláveis brancas boiando e vista para o mar"><img src="assets/foto78.jpg" alt="Piscina com margaridas infláveis brancas boiando, guarda-corpo de vidro e o mar ao fundo" loading="lazy" /><figcaption>Piscina com margaridas e vista para o mar</figcaption></figure>
+            <figure data-full="assets/foto80.jpg" data-cap="Piscina em plano aberto com as margaridas infláveis e a sauna ao fundo"><img src="assets/foto80.jpg" alt="Piscina em plano aberto com margaridas infláveis nas bordas, a sauna ao fundo e vista para o mar" loading="lazy" /><figcaption>Piscina com margaridas e a sauna</figcaption></figure>
+            <figure data-full="assets/foto81.jpg" data-cap="Pergolado de madeira decorado com cata-ventos e borboletas, com dois banquinhos"><img src="assets/foto81.jpg" alt="Pergolado de madeira decorado com cata-ventos e borboletas coloridas, com dois banquinhos de madeira" loading="lazy" /><figcaption>Pergolado decorado com cata-ventos</figcaption></figure>
+            <figure data-full="assets/foto82.jpg" data-cap="Chá de bebê na borda da piscina, com as letras BABY e balões brancos"><img src="assets/foto82.jpg" alt="Letras BABY com balões brancos na borda da piscina, decoração de chá de bebê com vista para o mar" loading="lazy" /><figcaption>Chá de bebê na borda da piscina</figcaption></figure>
+            <figure data-full="assets/foto91.jpg" data-cap="Piscina limpa em dia de sol, com a sauna e o mar ao fundo"><img src="assets/foto91.jpg" alt="Piscina limpa em dia de sol, com o pátio de pedra, a sauna de vidro e o mar ao fundo" loading="lazy" /><figcaption>Piscina em dia de sol, com a sauna</figcaption></figure>
+            <figure class="vid"><video src="assets/video1.mp4" poster="assets/video1-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo: passeio pelo pergolado e pelo jardim"></video><figcaption>Vídeo · passeio pelo pergolado e jardim</figcaption></figure>
+            <figure class="vid"><video src="assets/video2.mp4" poster="assets/video2-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo: passeio pela piscina, com a cascata da sauna e as margaridas infláveis"></video><figcaption>Vídeo · piscina, cascata da sauna e margaridas</figcaption></figure>
+            <figure class="vid"><video src="assets/video4.mp4" poster="assets/video4-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo: balanço decorado com flores no jardim"></video><figcaption>Vídeo · balanço decorado no jardim</figcaption></figure>
+            <figure data-full="assets/foto92.jpg" data-cap="Bar branco montado na área externa, com as garrafas coloridas"><img src="assets/foto92.jpg" alt="Bar branco montado na área externa com garrafas coloridas de bebidas sobre o balcão" loading="lazy" /><figcaption>Bar montado na área externa</figcaption></figure>
+            <figure data-full="assets/foto100.jpg" data-cap="Cerimônia de casamento montada na areia da praia, com cadeiras brancas e altar com flores de frente para o mar"><img src="assets/foto100.jpg" alt="Cerimônia de casamento montada na areia da praia, com cadeiras brancas, cestos de flores e o altar de frente para o mar" loading="lazy" /><figcaption>Cerimônia na areia da praia</figcaption></figure>
+            <figure data-full="assets/foto105.jpg" data-cap="Altar de casamento na praia em plano próximo, com aparador de madeira e guirlanda de flores"><img src="assets/foto105.jpg" alt="Altar de casamento na areia da praia em plano próximo, com aparador de madeira cercado por guirlanda de flores e o mar ao fundo" loading="lazy" /><figcaption>Altar da praia em plano próximo</figcaption></figure>
+            <figure data-full="assets/foto104.jpg" data-cap="Jardim com a palmeira prateada, o pergolado e a área da piscina ao fundo"><img src="assets/foto104.jpg" alt="Jardim gramado com palmeira prateada em destaque, o pergolado e a área da piscina ao fundo" loading="lazy" /><figcaption>Jardim com palmeira prateada</figcaption></figure>
+            <figure data-full="assets/foto106.jpg" data-cap="Estrutura de DJ montada na área da piscina, com caixas de som, iluminação e o mar ao fundo"><img src="assets/foto106.jpg" alt="Estrutura de DJ montada no pátio da piscina, com caixas de som, torres de iluminação e o mar ao fundo" loading="lazy" /><figcaption>Estrutura de DJ na piscina</figcaption></figure>
+            <figure data-full="assets/foto107.jpg" data-cap="Terraço externo montado com mesas de toalha azul e o mar ao fundo"><img src="assets/foto107.jpg" alt="Terraço externo de piso de pedra montado com mesas redondas de toalha azul, cadeiras brancas e o mar ao fundo" loading="lazy" /><figcaption>Terraço com mesas azuis e o mar</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="space-block flip">
+          <div class="space-info">
+            <h3>Salão fechado</h3>
+            <p>Climatizado e elegante, é o refúgio para a recepção, o jantar e a pista de dança — faça chuva ou faça sol. O lounge com poltronas brancas vira o cantinho das fotos e das conversas boas, e a cozinha dá suporte ao buffet.</p>
+            <ul class="feat">
+              <li>Ambiente climatizado</li>
+              <li>2 banheiros</li>
+              <li>Cozinha de apoio</li>
+              <li>Lounge para fotos e descanso</li>
+            </ul>
+          </div>
+          <div class="photo-grid">
+            <figure data-full="assets/foto27.jpg" data-cap="Festa de aniversário montada no salão fechado"><img src="assets/foto27.jpg" alt="Festa de aniversário em tons de rosa montada no salão fechado" loading="lazy" /><figcaption>Festa montada no salão fechado</figcaption></figure>
+            <figure data-full="assets/foto24.jpg" data-cap="Lounge do salão fechado, com poltronas brancas"><img src="assets/foto24.jpg" alt="Lounge com poltronas brancas e árvore de flores rosas" loading="lazy" /><figcaption>Lounge com poltronas brancas</figcaption></figure>
+            <figure data-full="assets/foto23.jpg" data-cap="Mesa de casamento em azul e branco no salão fechado"><img src="assets/foto23.jpg" alt="Mesa de casamento decorada em azul e branco com bolo de andares" loading="lazy" /><figcaption>Mesa de casamento</figcaption></figure>
+            <figure data-full="assets/foto25.jpg" data-cap="Mesa de buffet no salão fechado"><img src="assets/foto25.jpg" alt="Mesa de buffet com rechauds e panelas elétricas" loading="lazy" /><figcaption>Mesa de buffet</figcaption></figure>
+            <figure data-full="assets/foto29.jpg" data-cap="Salão fechado sem decoração, com mesas e cadeiras e piso de mármore preto"><img src="assets/foto29.jpg" alt="Salão fechado vazio com mesas redondas, cadeiras brancas e piso de mármore preto" loading="lazy" /><figcaption>Salão sem decoração, pronto para montar</figcaption></figure>
+            <figure data-full="assets/foto31.jpg" data-cap="Salão fechado com parede verde de jardim vertical"><img src="assets/foto31.jpg" alt="Salão fechado com mesas e a parede verde de jardim vertical ao fundo" loading="lazy" /><figcaption>Parede verde do salão</figcaption></figure>
+            <figure data-full="assets/foto32.jpg" data-cap="Salão fechado com lustre e piso de mármore preto"><img src="assets/foto32.jpg" alt="Salão fechado vazio com lustre no teto e piso de mármore preto" loading="lazy" /><figcaption>Salão com lustre</figcaption></figure>
+            <figure data-full="assets/foto50.jpg" data-cap="Parede verde do salão fechado com o número 50 luminoso"><img src="assets/foto50.jpg" alt="Parede verde do salão fechado com o número 50 luminoso" loading="lazy" /><figcaption>Parede verde com o 50 luminoso</figcaption></figure>
+            <figure data-full="assets/foto56.jpg" data-cap="Mesa posta de casamento em azul, com a mesa do bolo ao fundo"><img src="assets/foto56.jpg" alt="Mesa posta de casamento em azul, com taças azuis e a mesa do bolo ao fundo" loading="lazy" /><figcaption>Mesa posta de casamento em azul</figcaption></figure>
+            <figure data-full="assets/foto57.jpg" data-cap="Buffet completo com rechauds no salão fechado"><img src="assets/foto57.jpg" alt="Buffet completo com rechauds e pilhas de pratos no salão fechado" loading="lazy" /><figcaption>Buffet completo com rechauds</figcaption></figure>
+            <figure data-full="assets/foto60.jpg" data-cap="Mesa posta em azul, outro ângulo"><img src="assets/foto60.jpg" alt="Mesa posta com toalha azul, taças azuis e centro de flores brancas" loading="lazy" /><figcaption>Mesa posta em azul</figcaption></figure>
+            <figure data-full="assets/foto61.jpg" data-cap="Suqueira de água aromatizada no carrinho de bebidas"><img src="assets/foto61.jpg" alt="Suqueira de água aromatizada com limão e hortelã sobre o carrinho de bebidas" loading="lazy" /><figcaption>Água aromatizada no carrinho</figcaption></figure>
+            <figure data-full="assets/foto66.jpg" data-cap="Salão fechado vazio, com piso de mármore"><img src="assets/foto66.jpg" alt="Salão fechado vazio com piso de mármore preto brilhante e a parede verde ao fundo" loading="lazy" /><figcaption>Salão vazio, piso de mármore</figcaption></figure>
+            <figure data-full="assets/foto71.jpg" data-cap="Salão fechado vazio com mesas e cadeiras, sem decoração"><img src="assets/foto71.jpg" alt="Salão fechado vazio com mesas redondas e cadeiras brancas, sem decoração" loading="lazy" /><figcaption>Salão vazio com mesas e cadeiras</figcaption></figure>
+            <figure data-full="assets/foto72.jpg" data-cap="Painel de festa infantil com a mesa do bolo e os cilindros decorados no salão fechado"><img src="assets/foto72.jpg" alt="Painel de festa infantil com a mesa do bolo e os cilindros decorados no salão fechado" loading="lazy" /><figcaption>Festa infantil · mesa do bolo</figcaption></figure>
+            <figure data-full="assets/foto73.jpg" data-cap="Estante de madeira com as lembrancinhas da festa infantil"><img src="assets/foto73.jpg" alt="Estante de madeira com as lembrancinhas da festa infantil" loading="lazy" /><figcaption>Estante com as lembrancinhas</figcaption></figure>
+            <figure data-full="assets/foto74.jpg" data-cap="Cupcakes e doces da festa infantil, em close"><img src="assets/foto74.jpg" alt="Cupcakes e doces da festa infantil em close, com toppers dos personagens" loading="lazy" /><figcaption>Cupcakes e doces da festa</figcaption></figure>
+            <figure data-full="assets/foto75.jpg" data-cap="Bolo de aniversário da festa infantil, em close"><img src="assets/foto75.jpg" alt="Bolo de aniversário de dois andares com granulados coloridos, em close" loading="lazy" /><figcaption>Bolo de aniversário</figcaption></figure>
+            <figure data-full="assets/foto76.jpg" data-cap="Painel da festa infantil em plano aberto, mostrando o salão fechado"><img src="assets/foto76.jpg" alt="Painel da festa infantil em plano aberto, com as estantes de lembrancinhas e o salão fechado ao redor" loading="lazy" /><figcaption>Festa infantil · salão fechado</figcaption></figure>
+            <figure data-full="assets/foto77.jpg" data-cap="Festa infantil de 1 ano com tema de cerejinha, mesa do bolo rosa no salão fechado"><img src="assets/foto77.jpg" alt="Mesa do bolo rosa de festa infantil de 1 ano com tema de cerejinha, balões e painel de madeira no salão fechado" loading="lazy" /><figcaption>Festa infantil · 1 ano, tema cerejinha</figcaption></figure>
+            <figure data-full="assets/foto79.jpg" data-cap="Festa infantil com tema jardim encantado, borboleta luminosa e banquinho branco no salão fechado"><img src="assets/foto79.jpg" alt="Festa infantil com tema jardim encantado, borboleta luminosa dourada, banquinho branco e mesa de doces no salão fechado" loading="lazy" /><figcaption>Festa infantil · jardim encantado</figcaption></figure>
+            <figure data-full="assets/foto83.jpg" data-cap="Cerimônia de casamento montada no salão fechado, com cadeiras brancas e painéis em arco"><img src="assets/foto83.jpg" alt="Cerimônia de casamento montada no salão fechado, com cadeiras brancas, mesa do bolo e painéis em arco ao fundo" loading="lazy" /><figcaption>Cerimônia de casamento no salão fechado</figcaption></figure>
+            <figure data-full="assets/foto84.jpg" data-cap="Doces da festa infantil jardim encantado, nos cilindros rosas com abelhinha"><img src="assets/foto84.jpg" alt="Doces da festa infantil jardim encantado sobre cilindros rosas com abelhinha, flores gigantes e painel de borboletas" loading="lazy" /><figcaption>Festa infantil · doces do jardim encantado</figcaption></figure>
+            <figure data-full="assets/foto85.jpg" data-cap="Bolo da festa infantil jardim encantado, com a borboleta luminosa e o banquinho branco"><img src="assets/foto85.jpg" alt="Bolo de andares da festa infantil jardim encantado sobre cilindros rosas, com a borboleta luminosa dourada e o banquinho branco" loading="lazy" /><figcaption>Festa infantil · bolo do jardim encantado</figcaption></figure>
+            <figure data-full="assets/foto86.jpg" data-cap="Festa infantil jardim encantado em outro ângulo, com o arco de balões"><img src="assets/foto86.jpg" alt="Festa infantil jardim encantado vista de outro ângulo, com o bolo, os cilindros rosas e o arco de balões coloridos" loading="lazy" /><figcaption>Festa infantil · jardim encantado e arco de balões</figcaption></figure>
+            <figure data-full="assets/foto87.jpg" data-cap="Salão fechado com mesas redondas de toalha rosa montadas"><img src="assets/foto87.jpg" alt="Salão fechado com mesas redondas de toalha rosa, cadeiras brancas e centros de mesa com balões" loading="lazy" /><figcaption>Salão fechado · mesas com toalha rosa</figcaption></figure>
+            <figure data-full="assets/foto88.jpg" data-cap="Lembrancinha personalizada da festa infantil sobre a mesa rosa, em close"><img src="assets/foto88.jpg" alt="Lembrancinha personalizada da festa infantil de 1 ano em close, com laço rosa sobre a mesa de toalha rosa" loading="lazy" /><figcaption>Festa infantil · lembrancinha personalizada</figcaption></figure>
+            <figure data-full="assets/foto89.jpg" data-cap="Altar de casamento no salão fechado, com pergolado de madeira, cortinas brancas, aparador e tapete vermelho"><img src="assets/foto89.jpg" alt="Altar de casamento no salão fechado, com pergolado de madeira e cortinas brancas, aparador de madeira e a ponta do tapete vermelho com almofadas" loading="lazy" /><figcaption>Altar de casamento no salão fechado</figcaption></figure>
+            <figure data-full="assets/foto90.jpg" data-cap="Altar de casamento em plano próximo, com o aparador de madeira e as almofadas brancas sobre o tapete vermelho"><img src="assets/foto90.jpg" alt="Altar de casamento em plano próximo, com pergolado de madeira e cortinas brancas, aparador de madeira e almofadas brancas sobre o tapete vermelho" loading="lazy" /><figcaption>Altar de casamento · aparador e almofadas</figcaption></figure>
+            <figure class="vid"><video src="assets/video3.mp4" poster="assets/video3-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo: passeio pela festa infantil jardim encantado no salão fechado"></video><figcaption>Vídeo · festa infantil jardim encantado</figcaption></figure>
+            <figure data-full="assets/foto93.jpg" data-cap="Entrada do salão com arco de balões coloridos e o 30 em neon ao fundo"><img src="assets/foto93.jpg" alt="Entrada de vidro do salão decorada com arco de balões coloridos, com o painel da festa de 30 anos e o 30 em neon ao fundo" loading="lazy" /><figcaption>Entrada do salão · festa de 30 anos</figcaption></figure>
+            <figure data-full="assets/foto95.jpg" data-cap="Salão com mesas redondas coloridas montadas para a festa de 30 anos"><img src="assets/foto95.jpg" alt="Salão fechado com mesas redondas de toalhas coloridas e cadeiras brancas, com o painel da festa de 30 anos ao fundo" loading="lazy" /><figcaption>Salão · mesas coloridas da festa de 30</figcaption></figure>
+            <figure data-full="assets/foto99.jpg" data-cap="Painel da festa de 30 anos de frente, com a mesa do bolo e a casinha rosa"><img src="assets/foto99.jpg" alt="Painel da festa de 30 anos visto de frente, com arco de balões coloridos, o 30 em neon, a mesa do bolo e a casinha rosa" loading="lazy" /><figcaption>Painel da festa de 30 anos</figcaption></figure>
+            <figure data-full="assets/foto94.jpg" data-cap="Mesa do bolo da festa de 30 anos, com o arco de balões coloridos e a casinha rosa"><img src="assets/foto94.jpg" alt="Mesa do bolo da festa de 30 anos com o arco de balões coloridos, o 30 em neon e a casinha rosa decorativa" loading="lazy" /><figcaption>Festa de 30 anos · mesa do bolo</figcaption></figure>
+            <figure data-full="assets/foto96.jpg" data-cap="Bolo 'De repente 30' em close, com os doces ao redor"><img src="assets/foto96.jpg" alt="Bolo colorido com o topo 'De repente 30' em close, cercado de doces em forminhas de flores" loading="lazy" /><figcaption>Bolo “De repente 30” em close</figcaption></figure>
+            <figure data-full="assets/foto97.jpg" data-cap="Bolo da festa de 30 anos na mesa, com o 30 em neon ao fundo"><img src="assets/foto97.jpg" alt="Bolo colorido da festa de 30 anos sobre a mesa de doces, com o 30 em neon aceso ao fundo" loading="lazy" /><figcaption>Bolo com o 30 em neon</figcaption></figure>
+            <figure data-full="assets/foto98.jpg" data-cap="Painel da festa de 30 anos em plano amplo, com a mesa do bolo e a casinha rosa"><img src="assets/foto98.jpg" alt="Painel da festa de 30 anos em plano amplo, com o arco de balões, a mesa do bolo, os doces e a casinha rosa" loading="lazy" /><figcaption>Painel da festa de 30 anos · plano amplo</figcaption></figure>
+            <figure data-full="assets/foto101.jpg" data-cap="Salão fechado montado para recepção de casamento, com mesas redondas de toalha clara e guardanapos vermelhos"><img src="assets/foto101.jpg" alt="Salão fechado montado para recepção de casamento, com mesas redondas de toalha clara, centros de flores e guardanapos vermelhos" loading="lazy" /><figcaption>Recepção de casamento no salão</figcaption></figure>
+            <figure data-full="assets/foto102.jpg" data-cap="Recepção de casamento com o buffet decorado com folhas e lâmpadas penduradas"><img src="assets/foto102.jpg" alt="Recepção de casamento no salão fechado, com o buffet de madeira decorado com folhas verdes, flores e lâmpadas penduradas" loading="lazy" /><figcaption>Buffet decorado da recepção</figcaption></figure>
+            <figure data-full="assets/foto103.jpg" data-cap="Salão fechado montado para recepção de casamento, em outro ângulo, com a parede verde ao fundo"><img src="assets/foto103.jpg" alt="Salão fechado montado para recepção de casamento visto de outro ângulo, com mesas redondas postas e a parede verde ao fundo" loading="lazy" /><figcaption>Recepção · salão em outro ângulo</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="space-block">
+          <div class="space-info">
+            <h3>A casa</h3>
+            <p>A festa não precisa acabar na hora de ir embora. A casa recebe a família e os padrinhos para dormir, a noiva se arruma com calma no dia do casamento e todo mundo acorda com o barulho do mar.</p>
+            <ul class="feat">
+              <li>4 quartos, sendo 1 com suíte</li>
+              <li>Sala com TV e sofá</li>
+              <li>Sala de jantar com mesa grande</li>
+              <li>Cozinha completa</li>
+              <li>Mezanino</li>
+            </ul>
+          </div>
+          <div class="photo-grid">
+            <figure data-full="assets/foto13.jpg" data-cap="Sala da casa, com TV, sofás e mezanino"><img src="assets/foto13.jpg" alt="Sala da casa com sofás, tapete e mezanino de madeira" loading="lazy" /><figcaption>Sala com TV e mezanino</figcaption></figure>
+            <figure data-full="assets/foto12.jpg" data-cap="Quarto de casal da casa"><img src="assets/foto12.jpg" alt="Quarto de casal com cama arrumada e guarda-roupa de madeira" loading="lazy" /><figcaption>Quarto de casal</figcaption></figure>
+            <figure data-full="assets/foto19.jpg" data-cap="Sala de estar da casa"><img src="assets/foto19.jpg" alt="Sala de estar com sofás e cortinas" loading="lazy" /><figcaption>Sala de estar</figcaption></figure>
+            <figure data-full="assets/foto11.jpg" data-cap="Cozinha da casa"><img src="assets/foto11.jpg" alt="Cozinha da casa com armários e bancada" loading="lazy" /><figcaption>Cozinha da casa</figcaption></figure>
+            <figure data-full="assets/foto35.jpg" data-cap="Corredor do mezanino da casa, com janelas e piso de madeira"><img src="assets/foto35.jpg" alt="Corredor do mezanino da casa, com janelas e piso de madeira" loading="lazy" /><figcaption>Corredor do mezanino</figcaption></figure>
+            <figure data-full="assets/foto36.jpg" data-cap="Sala de jantar da casa, com mesa grande e cortinas brancas"><img src="assets/foto36.jpg" alt="Sala de jantar da casa com mesa grande, cadeiras pretas e cortinas brancas" loading="lazy" /><figcaption>Sala de jantar com mesa grande</figcaption></figure>
+            <figure data-full="assets/foto37.jpg" data-cap="Quarto de casal da casa, com cabeceira de madeira e janela"><img src="assets/foto37.jpg" alt="Quarto de casal com cama arrumada, cabeceira de madeira entalhada e janela com cortina" loading="lazy" /><figcaption>Quarto de casal com cabeceira de madeira</figcaption></figure>
+            <figure data-full="assets/foto38.jpg" data-cap="Quarto de casal da casa, com espelho grande"><img src="assets/foto38.jpg" alt="Quarto de casal com cama arrumada e espelho grande na parede" loading="lazy" /><figcaption>Quarto de casal com espelho grande</figcaption></figure>
+            <figure data-full="assets/foto39.jpg" data-cap="Outro quarto de casal da casa, com cama de casal e janela"><img src="assets/foto39.jpg" alt="Quarto com cama de casal arrumada e janela com cortinas" loading="lazy" /><figcaption>Outro quarto de casal</figcaption></figure>
+            <figure data-full="assets/foto40.jpg" data-cap="Sala de estar da casa, com vista para a sala de jantar"><img src="assets/foto40.jpg" alt="Sala de estar da casa com sofá e vista para a sala de jantar ao fundo" loading="lazy" /><figcaption>Sala de estar com vista para o jantar</figcaption></figure>
+            <figure data-full="assets/foto41.jpg" data-cap="Sala de jantar da casa, com parede terracota e espelho"><img src="assets/foto41.jpg" alt="Sala de jantar com mesa grande, parede terracota e espelho decorativo" loading="lazy" /><figcaption>Sala de jantar com parede terracota</figcaption></figure>
+            <figure data-full="assets/foto42.jpg" data-cap="Quarto com camas de solteiro sob o teto de madeira"><img src="assets/foto42.jpg" alt="Quarto com camas de solteiro sob o teto de madeira" loading="lazy" /><figcaption>Quarto de solteiro sob o teto de madeira</figcaption></figure>
+            <figure data-full="assets/foto43.jpg" data-cap="Quarto com camas de solteiro, vista frontal"><img src="assets/foto43.jpg" alt="Quarto com camas de solteiro, vista frontal" loading="lazy" /><figcaption>Quarto de solteiro, vista frontal</figcaption></figure>
+            <figure data-full="assets/foto44.jpg" data-cap="Sala e sala de jantar vistas do mezanino, com o lustre"><img src="assets/foto44.jpg" alt="Sala e sala de jantar da casa vistas do mezanino, com o lustre" loading="lazy" /><figcaption>Sala e jantar vistas do mezanino</figcaption></figure>
+            <figure data-full="assets/foto45.jpg" data-cap="Mezanino e escada, com a balaustrada de madeira"><img src="assets/foto45.jpg" alt="Mezanino e escada da casa, com a balaustrada de madeira" loading="lazy" /><figcaption>Mezanino e escada de madeira</figcaption></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="gallery-sec" id="galeria">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="rule"></div>
+          <h2>Galeria</h2>
+          <p>Toque numa foto para ver de perto cada cantinho da casa.</p>
+        </div>
+        <div class="gallery">
+          <figure data-full="assets/foto09.jpg" data-cap="Balanço decorado com flores no jardim"><img src="assets/foto09.jpg" alt="Balanço de madeira decorado com flores amarelas no jardim" loading="lazy" /><figcaption>Balanço do jardim</figcaption></figure>
+          <figure data-full="assets/foto06.jpg" data-cap="Mesa de aniversário com girassóis"><img src="assets/foto06.jpg" alt="Mesa de aniversário decorada com girassóis e bolo" loading="lazy" /><figcaption>Aniversário com girassóis</figcaption></figure>
+          <figure data-full="assets/foto08.jpg" data-cap="Churrasqueira da área gourmet"><img src="assets/foto08.jpg" alt="Churrasqueira embutida e fogão da área gourmet" loading="lazy" /><figcaption>Churrasqueira</figcaption></figure>
+          <figure data-full="assets/foto03.jpg" data-cap="Banheiro acessível — Sr."><img src="assets/foto03.jpg" alt="Porta de banheiro acessível masculino decorada com flores" loading="lazy" /><figcaption>Banheiro acessível · Sr.</figcaption></figure>
+          <figure data-full="assets/foto04.jpg" data-cap="Banheiro acessível — Sra."><img src="assets/foto04.jpg" alt="Porta de banheiro acessível feminino decorada com flores" loading="lazy" /><figcaption>Banheiro acessível · Sra.</figcaption></figure>
+          <figure data-full="assets/foto17.jpg" data-cap="Mezanino e escada da casa"><img src="assets/foto17.jpg" alt="Escada e mezanino de madeira da casa" loading="lazy" /><figcaption>Mezanino e escada</figcaption></figure>
+          <figure data-full="assets/foto18.jpg" data-cap="Outro quarto de casal da casa"><img src="assets/foto18.jpg" alt="Quarto de casal com cama e parede de tijolinhos" loading="lazy" /><figcaption>Quarto de casal</figcaption></figure>
+          <figure data-full="assets/foto15.jpg" data-cap="Quarto com camas de solteiro"><img src="assets/foto15.jpg" alt="Quarto com camas de solteiro arrumadas" loading="lazy" /><figcaption>Quarto de solteiro</figcaption></figure>
+          <figure data-full="assets/foto14.jpg" data-cap="Banheiro da casa"><img src="assets/foto14.jpg" alt="Banheiro da casa com box e bancada" loading="lazy" /><figcaption>Banheiro da casa</figcaption></figure>
+          <figure data-full="assets/foto16.jpg" data-cap="Banheiro da suíte"><img src="assets/foto16.jpg" alt="Banheiro com bancada de granito e espelho" loading="lazy" /><figcaption>Banheiro da suíte</figcaption></figure>
+          <figure data-full="assets/foto20.jpg" data-cap="Piscina e mar de Ponta Negra"><img src="assets/foto20.jpg" alt="Piscina azul com a praia de Ponta Negra ao fundo" loading="lazy" /><figcaption>Piscina e o mar</figcaption></figure>
+          <figure data-full="assets/foto28.jpg" data-cap="Fachada da Casa de Vidro vista da rua, de frente para o mar"><img src="assets/foto28.jpg" alt="Fachada da Casa de Vidro Eventos vista da rua, com o letreiro e o número 159" loading="lazy" /><figcaption>Fachada, de frente para o mar</figcaption></figure>
+          <figure data-full="assets/foto29.jpg" data-cap="Salão fechado sem decoração, com mesas e cadeiras"><img src="assets/foto29.jpg" alt="Salão fechado vazio com mesas redondas e cadeiras brancas" loading="lazy" /><figcaption>Salão fechado sem decoração</figcaption></figure>
+          <figure data-full="assets/foto31.jpg" data-cap="Salão fechado com parede verde de jardim vertical"><img src="assets/foto31.jpg" alt="Salão fechado com a parede verde de jardim vertical ao fundo" loading="lazy" /><figcaption>Parede verde do salão</figcaption></figure>
+          <figure data-full="assets/foto32.jpg" data-cap="Salão fechado com lustre e piso de mármore preto"><img src="assets/foto32.jpg" alt="Salão fechado vazio com lustre e piso de mármore preto" loading="lazy" /><figcaption>Salão fechado com lustre</figcaption></figure>
+          <figure data-full="assets/foto33.jpg" data-cap="Jardim com gramado, caminho de pedras, campo de areia e piscina ao fundo"><img src="assets/foto33.jpg" alt="Jardim gramado com caminho de pedras e a piscina ao fundo" loading="lazy" /><figcaption>Jardim da casa</figcaption></figure>
+          <figure data-full="assets/foto35.jpg" data-cap="Corredor do mezanino da casa, com janelas e piso de madeira"><img src="assets/foto35.jpg" alt="Corredor do mezanino da casa, com janelas e piso de madeira" loading="lazy" /><figcaption>Corredor do mezanino</figcaption></figure>
+          <figure data-full="assets/foto36.jpg" data-cap="Sala de jantar da casa, com mesa grande e cortinas brancas"><img src="assets/foto36.jpg" alt="Sala de jantar da casa com mesa grande, cadeiras pretas e cortinas brancas" loading="lazy" /><figcaption>Sala de jantar da casa</figcaption></figure>
+          <figure data-full="assets/foto37.jpg" data-cap="Quarto de casal da casa, com cabeceira de madeira e janela"><img src="assets/foto37.jpg" alt="Quarto de casal com cama arrumada, cabeceira de madeira entalhada e janela com cortina" loading="lazy" /><figcaption>Quarto com cabeceira de madeira</figcaption></figure>
+          <figure data-full="assets/foto38.jpg" data-cap="Quarto de casal da casa, com espelho grande"><img src="assets/foto38.jpg" alt="Quarto de casal com cama arrumada e espelho grande na parede" loading="lazy" /><figcaption>Quarto com espelho grande</figcaption></figure>
+          <figure data-full="assets/foto39.jpg" data-cap="Outro quarto de casal da casa, com cama de casal e janela"><img src="assets/foto39.jpg" alt="Quarto com cama de casal arrumada e janela com cortinas" loading="lazy" /><figcaption>Outro quarto de casal</figcaption></figure>
+          <figure data-full="assets/foto40.jpg" data-cap="Sala de estar da casa, com vista para a sala de jantar"><img src="assets/foto40.jpg" alt="Sala de estar da casa com sofá e vista para a sala de jantar ao fundo" loading="lazy" /><figcaption>Sala de estar da casa</figcaption></figure>
+          <figure data-full="assets/foto41.jpg" data-cap="Sala de jantar da casa, com parede terracota e espelho"><img src="assets/foto41.jpg" alt="Sala de jantar com mesa grande, parede terracota e espelho decorativo" loading="lazy" /><figcaption>Sala de jantar · parede terracota</figcaption></figure>
+          <figure data-full="assets/foto42.jpg" data-cap="Quarto com camas de solteiro sob o teto de madeira"><img src="assets/foto42.jpg" alt="Quarto com camas de solteiro sob o teto de madeira" loading="lazy" /><figcaption>Quarto de solteiro · teto de madeira</figcaption></figure>
+          <figure data-full="assets/foto43.jpg" data-cap="Quarto com camas de solteiro, vista frontal"><img src="assets/foto43.jpg" alt="Quarto com camas de solteiro, vista frontal" loading="lazy" /><figcaption>Quarto de solteiro · vista frontal</figcaption></figure>
+          <figure data-full="assets/foto44.jpg" data-cap="Sala e sala de jantar vistas do mezanino, com o lustre"><img src="assets/foto44.jpg" alt="Sala e sala de jantar da casa vistas do mezanino, com o lustre" loading="lazy" /><figcaption>Sala e jantar do mezanino</figcaption></figure>
+          <figure data-full="assets/foto45.jpg" data-cap="Mezanino e escada, com a balaustrada de madeira"><img src="assets/foto45.jpg" alt="Mezanino e escada da casa, com a balaustrada de madeira" loading="lazy" /><figcaption>Mezanino e escada</figcaption></figure>
+          <figure data-full="assets/foto46.jpg" data-cap="Festa de 15 anos em azul e dourado na área externa"><img src="assets/foto46.jpg" alt="Festa de 15 anos decorada em azul e dourado na área externa" loading="lazy" /><figcaption>Festa de 15 anos na área externa</figcaption></figure>
+          <figure data-full="assets/foto48.jpg" data-cap="Mesa do bolo da festa de 15 anos, em azul e dourado"><img src="assets/foto48.jpg" alt="Mesa do bolo da festa de 15 anos decorada em azul e dourado" loading="lazy" /><figcaption>Mesa do bolo · 15 anos</figcaption></figure>
+          <figure data-full="assets/foto50.jpg" data-cap="Parede verde do salão fechado com o número 50 luminoso"><img src="assets/foto50.jpg" alt="Parede verde do salão fechado com o número 50 luminoso" loading="lazy" /><figcaption>Parede verde · 50 luminoso</figcaption></figure>
+          <figure data-full="assets/foto51.jpg" data-cap="Balanço com guirlanda de flores brancas no jardim"><img src="assets/foto51.jpg" alt="Balanço de madeira com guirlanda de flores brancas no jardim" loading="lazy" /><figcaption>Balanço com flores brancas</figcaption></figure>
+          <figure data-full="assets/foto56.jpg" data-cap="Mesa posta de casamento em azul, com a mesa do bolo ao fundo"><img src="assets/foto56.jpg" alt="Mesa posta de casamento em azul, com taças azuis e a mesa do bolo ao fundo" loading="lazy" /><figcaption>Mesa posta de casamento · azul</figcaption></figure>
+          <figure data-full="assets/foto57.jpg" data-cap="Buffet completo com rechauds no salão fechado"><img src="assets/foto57.jpg" alt="Buffet completo com rechauds e pilhas de pratos no salão fechado" loading="lazy" /><figcaption>Buffet com rechauds</figcaption></figure>
+          <figure data-full="assets/foto60.jpg" data-cap="Mesa posta em azul, outro ângulo"><img src="assets/foto60.jpg" alt="Mesa posta com toalha azul, taças azuis e centro de flores brancas" loading="lazy" /><figcaption>Mesa posta · azul</figcaption></figure>
+          <figure data-full="assets/foto61.jpg" data-cap="Suqueira de água aromatizada no carrinho de bebidas"><img src="assets/foto61.jpg" alt="Suqueira de água aromatizada com limão e hortelã sobre o carrinho de bebidas" loading="lazy" /><figcaption>Água aromatizada</figcaption></figure>
+          <figure data-full="assets/foto63.jpg" data-cap="Piscina e pátio de pedra vistos do jardim, sem evento montado"><img src="assets/foto63.jpg" alt="Piscina com pátio de pedra e guarda-corpo de vidro, vista do caminho do jardim" loading="lazy" /><figcaption>Piscina vista do jardim</figcaption></figure>
+          <figure data-full="assets/foto64.jpg" data-cap="Pátio de pedra com a piscina e o gramado, sem evento montado"><img src="assets/foto64.jpg" alt="Pátio de pedra ao lado da piscina, com o gramado ao fundo" loading="lazy" /><figcaption>Pátio de pedra e piscina</figcaption></figure>
+          <figure data-full="assets/foto65.jpg" data-cap="Gramado com o campo de areia, sem evento montado"><img src="assets/foto65.jpg" alt="Gramado com o campo de areia de futevôlei ao fundo" loading="lazy" /><figcaption>Gramado e campo de areia</figcaption></figure>
+          <figure data-full="assets/foto67.jpg" data-cap="Jardim com caminho de pedras, sem evento montado"><img src="assets/foto67.jpg" alt="Jardim gramado com caminho de pedras e plantas" loading="lazy" /><figcaption>Jardim · caminho de pedras</figcaption></figure>
+          <figure data-full="assets/foto68.jpg" data-cap="Jardim com caminho de pedras e vista para o mar"><img src="assets/foto68.jpg" alt="Jardim com caminho de pedras e o mar de Ponta Negra ao fundo" loading="lazy" /><figcaption>Jardim com vista para o mar</figcaption></figure>
+          <figure data-full="assets/foto69.jpg" data-cap="Gramado lateral da área externa, sem evento montado"><img src="assets/foto69.jpg" alt="Gramado lateral da área externa da casa" loading="lazy" /><figcaption>Gramado lateral</figcaption></figure>
+          <figure data-full="assets/foto70.jpg" data-cap="Área gourmet interna, com balcão e bar de apoio"><img src="assets/foto70.jpg" alt="Área gourmet interna com piso de pedra, balcão e bar de apoio" loading="lazy" /><figcaption>Área gourmet · balcão e bar</figcaption></figure>
+          <figure data-full="assets/foto66.jpg" data-cap="Salão fechado vazio, com piso de mármore"><img src="assets/foto66.jpg" alt="Salão fechado vazio com piso de mármore preto brilhante e a parede verde ao fundo" loading="lazy" /><figcaption>Salão fechado · piso de mármore</figcaption></figure>
+          <figure data-full="assets/foto71.jpg" data-cap="Salão fechado vazio com mesas e cadeiras, sem decoração"><img src="assets/foto71.jpg" alt="Salão fechado vazio com mesas redondas e cadeiras brancas, sem decoração" loading="lazy" /><figcaption>Salão fechado vazio</figcaption></figure>
+          <figure data-full="assets/foto72.jpg" data-cap="Painel de festa infantil com a mesa do bolo e os cilindros decorados no salão fechado"><img src="assets/foto72.jpg" alt="Painel de festa infantil com a mesa do bolo e os cilindros decorados no salão fechado" loading="lazy" /><figcaption>Festa infantil · mesa do bolo</figcaption></figure>
+          <figure data-full="assets/foto73.jpg" data-cap="Estante de madeira com as lembrancinhas da festa infantil"><img src="assets/foto73.jpg" alt="Estante de madeira com as lembrancinhas da festa infantil" loading="lazy" /><figcaption>Lembrancinhas da festa infantil</figcaption></figure>
+          <figure data-full="assets/foto74.jpg" data-cap="Cupcakes e doces da festa infantil, em close"><img src="assets/foto74.jpg" alt="Cupcakes e doces da festa infantil em close, com toppers dos personagens" loading="lazy" /><figcaption>Cupcakes e doces · festa infantil</figcaption></figure>
+          <figure data-full="assets/foto75.jpg" data-cap="Bolo de aniversário da festa infantil, em close"><img src="assets/foto75.jpg" alt="Bolo de aniversário de dois andares com granulados coloridos, em close" loading="lazy" /><figcaption>Bolo de aniversário · festa infantil</figcaption></figure>
+          <figure data-full="assets/foto76.jpg" data-cap="Painel da festa infantil em plano aberto, mostrando o salão fechado"><img src="assets/foto76.jpg" alt="Painel da festa infantil em plano aberto, com as estantes de lembrancinhas e o salão fechado ao redor" loading="lazy" /><figcaption>Festa infantil no salão fechado</figcaption></figure>
+          <figure data-full="assets/foto77.jpg" data-cap="Festa infantil de 1 ano com tema de cerejinha, mesa do bolo rosa no salão fechado"><img src="assets/foto77.jpg" alt="Mesa do bolo rosa de festa infantil de 1 ano com tema de cerejinha, balões e painel de madeira no salão fechado" loading="lazy" /><figcaption>Festa infantil · tema cerejinha</figcaption></figure>
+          <figure data-full="assets/foto78.jpg" data-cap="Piscina com margaridas infláveis brancas boiando e vista para o mar"><img src="assets/foto78.jpg" alt="Piscina com margaridas infláveis brancas boiando, guarda-corpo de vidro e o mar ao fundo" loading="lazy" /><figcaption>Piscina com margaridas</figcaption></figure>
+          <figure data-full="assets/foto80.jpg" data-cap="Piscina em plano aberto com as margaridas infláveis e a sauna ao fundo"><img src="assets/foto80.jpg" alt="Piscina em plano aberto com margaridas infláveis nas bordas, a sauna ao fundo e vista para o mar" loading="lazy" /><figcaption>Piscina e sauna</figcaption></figure>
+          <figure data-full="assets/foto81.jpg" data-cap="Pergolado de madeira decorado com cata-ventos e borboletas, com dois banquinhos"><img src="assets/foto81.jpg" alt="Pergolado de madeira decorado com cata-ventos e borboletas coloridas, com dois banquinhos de madeira" loading="lazy" /><figcaption>Pergolado com cata-ventos</figcaption></figure>
+          <figure data-full="assets/foto82.jpg" data-cap="Chá de bebê na borda da piscina, com as letras BABY e balões brancos"><img src="assets/foto82.jpg" alt="Letras BABY com balões brancos na borda da piscina, decoração de chá de bebê com vista para o mar" loading="lazy" /><figcaption>Chá de bebê na piscina</figcaption></figure>
+          <figure data-full="assets/foto79.jpg" data-cap="Festa infantil com tema jardim encantado, borboleta luminosa e banquinho branco no salão fechado"><img src="assets/foto79.jpg" alt="Festa infantil com tema jardim encantado, borboleta luminosa dourada, banquinho branco e mesa de doces no salão fechado" loading="lazy" /><figcaption>Festa infantil · jardim encantado</figcaption></figure>
+          <figure data-full="assets/foto83.jpg" data-cap="Cerimônia de casamento montada no salão fechado, com cadeiras brancas e painéis em arco"><img src="assets/foto83.jpg" alt="Cerimônia de casamento montada no salão fechado, com cadeiras brancas, mesa do bolo e painéis em arco ao fundo" loading="lazy" /><figcaption>Cerimônia de casamento</figcaption></figure>
+          <figure data-full="assets/foto84.jpg" data-cap="Doces da festa infantil jardim encantado, nos cilindros rosas com abelhinha"><img src="assets/foto84.jpg" alt="Doces da festa infantil jardim encantado sobre cilindros rosas com abelhinha, flores gigantes e painel de borboletas" loading="lazy" /><figcaption>Doces · jardim encantado</figcaption></figure>
+          <figure data-full="assets/foto85.jpg" data-cap="Bolo da festa infantil jardim encantado, com a borboleta luminosa e o banquinho branco"><img src="assets/foto85.jpg" alt="Bolo de andares da festa infantil jardim encantado sobre cilindros rosas, com a borboleta luminosa dourada e o banquinho branco" loading="lazy" /><figcaption>Bolo · jardim encantado</figcaption></figure>
+          <figure data-full="assets/foto86.jpg" data-cap="Festa infantil jardim encantado em outro ângulo, com o arco de balões"><img src="assets/foto86.jpg" alt="Festa infantil jardim encantado vista de outro ângulo, com o bolo, os cilindros rosas e o arco de balões coloridos" loading="lazy" /><figcaption>Jardim encantado · arco de balões</figcaption></figure>
+          <figure data-full="assets/foto87.jpg" data-cap="Salão fechado com mesas redondas de toalha rosa montadas"><img src="assets/foto87.jpg" alt="Salão fechado com mesas redondas de toalha rosa, cadeiras brancas e centros de mesa com balões" loading="lazy" /><figcaption>Salão fechado · mesas rosas</figcaption></figure>
+          <figure data-full="assets/foto88.jpg" data-cap="Lembrancinha personalizada da festa infantil sobre a mesa rosa, em close"><img src="assets/foto88.jpg" alt="Lembrancinha personalizada da festa infantil de 1 ano em close, com laço rosa sobre a mesa de toalha rosa" loading="lazy" /><figcaption>Lembrancinha personalizada</figcaption></figure>
+          <figure data-full="assets/foto89.jpg" data-cap="Altar de casamento no salão fechado, com pergolado de madeira, cortinas brancas, aparador e tapete vermelho"><img src="assets/foto89.jpg" alt="Altar de casamento no salão fechado, com pergolado de madeira e cortinas brancas, aparador de madeira e a ponta do tapete vermelho com almofadas" loading="lazy" /><figcaption>Altar de casamento</figcaption></figure>
+          <figure data-full="assets/foto90.jpg" data-cap="Altar de casamento em plano próximo, com o aparador de madeira e as almofadas brancas sobre o tapete vermelho"><img src="assets/foto90.jpg" alt="Altar de casamento em plano próximo, com pergolado de madeira e cortinas brancas, aparador de madeira e almofadas brancas sobre o tapete vermelho" loading="lazy" /><figcaption>Altar · aparador e almofadas</figcaption></figure>
+          <figure data-full="assets/foto91.jpg" data-cap="Piscina limpa em dia de sol, com a sauna e o mar ao fundo"><img src="assets/foto91.jpg" alt="Piscina limpa em dia de sol, com o pátio de pedra, a sauna de vidro e o mar ao fundo" loading="lazy" /><figcaption>Piscina em dia de sol</figcaption></figure>
+          <figure data-full="assets/foto92.jpg" data-cap="Bar branco montado na área externa, com as garrafas coloridas"><img src="assets/foto92.jpg" alt="Bar branco montado na área externa com garrafas coloridas de bebidas sobre o balcão" loading="lazy" /><figcaption>Bar na área externa</figcaption></figure>
+          <figure data-full="assets/foto93.jpg" data-cap="Entrada do salão com arco de balões coloridos e o 30 em neon ao fundo"><img src="assets/foto93.jpg" alt="Entrada de vidro do salão decorada com arco de balões coloridos, com o painel da festa de 30 anos e o 30 em neon ao fundo" loading="lazy" /><figcaption>Entrada · festa de 30 anos</figcaption></figure>
+          <figure data-full="assets/foto94.jpg" data-cap="Mesa do bolo da festa de 30 anos, com o arco de balões coloridos e a casinha rosa"><img src="assets/foto94.jpg" alt="Mesa do bolo da festa de 30 anos com o arco de balões coloridos, o 30 em neon e a casinha rosa decorativa" loading="lazy" /><figcaption>Mesa do bolo · 30 anos</figcaption></figure>
+          <figure data-full="assets/foto95.jpg" data-cap="Salão com mesas redondas coloridas montadas para a festa de 30 anos"><img src="assets/foto95.jpg" alt="Salão fechado com mesas redondas de toalhas coloridas e cadeiras brancas, com o painel da festa de 30 anos ao fundo" loading="lazy" /><figcaption>Mesas coloridas · festa de 30</figcaption></figure>
+          <figure data-full="assets/foto96.jpg" data-cap="Bolo 'De repente 30' em close, com os doces ao redor"><img src="assets/foto96.jpg" alt="Bolo colorido com o topo 'De repente 30' em close, cercado de doces em forminhas de flores" loading="lazy" /><figcaption>Bolo “De repente 30”</figcaption></figure>
+          <figure data-full="assets/foto97.jpg" data-cap="Bolo da festa de 30 anos na mesa, com o 30 em neon ao fundo"><img src="assets/foto97.jpg" alt="Bolo colorido da festa de 30 anos sobre a mesa de doces, com o 30 em neon aceso ao fundo" loading="lazy" /><figcaption>Bolo e o 30 em neon</figcaption></figure>
+          <figure data-full="assets/foto98.jpg" data-cap="Painel da festa de 30 anos em plano amplo, com a mesa do bolo e a casinha rosa"><img src="assets/foto98.jpg" alt="Painel da festa de 30 anos em plano amplo, com o arco de balões, a mesa do bolo, os doces e a casinha rosa" loading="lazy" /><figcaption>Painel de 30 anos · plano amplo</figcaption></figure>
+          <figure data-full="assets/foto99.jpg" data-cap="Painel da festa de 30 anos de frente, com a mesa do bolo e a casinha rosa"><img src="assets/foto99.jpg" alt="Painel da festa de 30 anos visto de frente, com arco de balões coloridos, o 30 em neon, a mesa do bolo e a casinha rosa" loading="lazy" /><figcaption>Painel de 30 anos · de frente</figcaption></figure>
+          <figure data-full="assets/foto100.jpg" data-cap="Cerimônia de casamento montada na areia da praia, com cadeiras brancas e altar com flores de frente para o mar"><img src="assets/foto100.jpg" alt="Cerimônia de casamento montada na areia da praia, com cadeiras brancas, cestos de flores e o altar de frente para o mar" loading="lazy" /><figcaption>Cerimônia na praia</figcaption></figure>
+          <figure data-full="assets/foto101.jpg" data-cap="Salão fechado montado para recepção de casamento, com mesas redondas de toalha clara e guardanapos vermelhos"><img src="assets/foto101.jpg" alt="Salão fechado montado para recepção de casamento, com mesas redondas de toalha clara, centros de flores e guardanapos vermelhos" loading="lazy" /><figcaption>Recepção de casamento</figcaption></figure>
+          <figure data-full="assets/foto102.jpg" data-cap="Recepção de casamento com o buffet decorado com folhas e lâmpadas penduradas"><img src="assets/foto102.jpg" alt="Recepção de casamento no salão fechado, com o buffet de madeira decorado com folhas verdes, flores e lâmpadas penduradas" loading="lazy" /><figcaption>Buffet da recepção</figcaption></figure>
+          <figure data-full="assets/foto103.jpg" data-cap="Salão fechado montado para recepção de casamento, em outro ângulo, com a parede verde ao fundo"><img src="assets/foto103.jpg" alt="Salão fechado montado para recepção de casamento visto de outro ângulo, com mesas redondas postas e a parede verde ao fundo" loading="lazy" /><figcaption>Recepção · outro ângulo</figcaption></figure>
+          <figure data-full="assets/foto104.jpg" data-cap="Jardim com a palmeira prateada, o pergolado e a área da piscina ao fundo"><img src="assets/foto104.jpg" alt="Jardim gramado com palmeira prateada em destaque, o pergolado e a área da piscina ao fundo" loading="lazy" /><figcaption>Palmeira prateada do jardim</figcaption></figure>
+          <figure data-full="assets/foto105.jpg" data-cap="Altar de casamento na praia em plano próximo, com aparador de madeira e guirlanda de flores"><img src="assets/foto105.jpg" alt="Altar de casamento na areia da praia em plano próximo, com aparador de madeira cercado por guirlanda de flores e o mar ao fundo" loading="lazy" /><figcaption>Altar da praia · plano próximo</figcaption></figure>
+          <figure data-full="assets/foto106.jpg" data-cap="Estrutura de DJ montada na área da piscina, com caixas de som, iluminação e o mar ao fundo"><img src="assets/foto106.jpg" alt="Estrutura de DJ montada no pátio da piscina, com caixas de som, torres de iluminação e o mar ao fundo" loading="lazy" /><figcaption>DJ na área da piscina</figcaption></figure>
+          <figure data-full="assets/foto107.jpg" data-cap="Terraço externo montado com mesas de toalha azul e o mar ao fundo"><img src="assets/foto107.jpg" alt="Terraço externo de piso de pedra montado com mesas redondas de toalha azul, cadeiras brancas e o mar ao fundo" loading="lazy" /><figcaption>Terraço · mesas azuis</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUEM RECEBE ============ -->
+    <section id="quem-recebe">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="rule"></div>
+          <h2>Quem recebe você</h2>
+          <p>Por trás de cada festa tem gente que conhece a casa como a própria casa — e trata a sua comemoração como se fosse dela.</p>
+        </div>
+        <div class="hosts">
+          <article class="host-card">
+            <div class="host-avatar" aria-hidden="true">M</div>
+            <div>
+              <h3>Marcos</h3>
+              <p class="role">Recebe os convidados</p>
+              <p>É o Marcos quem abre a porta, apresenta cada ambiente e acompanha a sua festa de perto. Quem já comemorou aqui destaca o mesmo: ele é muito receptivo e faz todo mundo se sentir em casa desde a chegada.</p>
+            </div>
+          </article>
+          <article class="host-card">
+            <div class="host-avatar" aria-hidden="true">A</div>
+            <div>
+              <h3>Alex</h3>
+              <p class="role">Cuida de cada canto</p>
+              <p>O Alex cuida da casa com uma atenção que aparece nas avaliações: jardim, piscina, salões e quartos sempre impecáveis para o seu dia. É esse cuidado que deixa tudo pronto — você só precisa chegar e comemorar.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="reviews-sec" id="avaliacoes">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="rule"></div>
+          <h2>Quem comemorou aqui, conta</h2>
+          <p>Depoimentos de clientes que fizeram a festa na Casa de Vidro.</p>
+        </div>
+        <div class="rating-badge">
+          <span class="score">4,9</span>
+          <span><span class="stars" aria-label="Nota 4,9 de 5">★★★★★</span><br /><span class="src">nota média no Google</span></span>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote>“O casamento da minha filha foi celebrado lá e foi lindíssimo. A noiva teve lugar para se arrumar, fazer a maquiagem e depois se hospedar — tudo em um só lugar.”</blockquote>
+            <footer><span class="initial" aria-hidden="true">E</span><span><strong>Elaine</strong> · avaliação no Google</span></footer>
+          </article>
+          <article class="review">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote>“Um lugar aconchegante, lindo e muito bem cuidado — a sensação é de estar em casa. O Marcos é muito receptivo e o Alex cuida da casa com muita atenção.”</blockquote>
+            <footer><span class="initial" aria-hidden="true">P</span><span><strong>Patrícia</strong> · avaliação no Google</span></footer>
+          </article>
+          <article class="review">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote>“Salão com vista para o mar, piscina, pula-pula e brinquedos para as crianças e ainda uma área para futevôlei. Diversão para todo mundo.”</blockquote>
+            <footer><span class="initial" aria-hidden="true">W</span><span><strong>William</strong> · avaliação no Google</span></footer>
+          </article>
+          <article class="review">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote>“A paisagem é simplesmente deslumbrante.”</blockquote>
+            <footer><span class="initial" aria-hidden="true">C</span><span><strong>Cleber</strong> · avaliação no Google</span></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MONTE SEU CONVITE ============ -->
+    <section id="convite">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="rule"></div>
+          <h2>Monte seu convite</h2>
+          <p>Preencha os dados e veja o convite se montar na hora. Depois, é um toque para consultar a disponibilidade e os valores da data no WhatsApp.</p>
+        </div>
+        <div class="invite-grid">
+          <form class="form-card" id="inviteForm">
+            <div class="field">
+              <label>Tipo de festa</label>
+              <div class="type-pills" role="group" aria-label="Tipo de festa do convite">
+                <button type="button" class="type-pill" data-type="casamento" aria-pressed="true">Casamento</button>
+                <button type="button" class="type-pill" data-type="aniversario" aria-pressed="false">Aniversário</button>
+                <button type="button" class="type-pill" data-type="confraternizacao" aria-pressed="false">Confraternização</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="fNames" id="namesLabel">Nome dos noivos</label>
+              <input type="text" id="fNames" placeholder="Ex.: Ana &amp; Pedro" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="fDate">Data da festa</label>
+              <input type="date" id="fDate" />
+            </div>
+            <div class="field">
+              <label for="fGuests">Número aproximado de convidados</label>
+              <input type="number" id="fGuests" min="1" max="999" inputmode="numeric" placeholder="Ex.: 80" />
+            </div>
+            <p class="form-note">Valores e itens da locação são passados na conversa — monte o convite e consulte a sua data.</p>
+            <p class="weekday-note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+              <span>Sua data cai de <strong>segunda a quinta</strong>? Temos condições especiais para dias de semana — pergunte na conversa!</span>
+            </p>
+            <a class="btn btn-wa btn-full" id="waSend" href="https://wa.me/5521970053817" target="_blank" rel="noopener">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+              Consultar essa data
+            </a>
+          </form>
+
+          <div class="invite-preview" aria-live="polite">
+            <div class="invite-frame">
+              <img class="mini-logo" src="assets/logo.png" alt="" />
+              <p class="house">Casa de Vidro Eventos</p>
+              <p class="kind" id="pvKind">Casamento</p>
+              <p class="names" id="pvNames">Ana &amp; Pedro</p>
+              <p class="invite-line" id="pvLine">convidam você para celebrar com eles</p>
+              <div class="divider"><span>✦</span></div>
+              <p class="when" id="pvWhen">Escolha a data da festa</p>
+              <p class="where">Ponta Negra · Maricá · RJ</p>
+              <p class="guests" id="pvGuests"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO E CONTATO ============ -->
+    <section class="contact-sec" id="contato">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="rule"></div>
+          <h2>Onde fica</h2>
+          <p>Em Ponta Negra, de frente para o mar — pertinho de você em Maricá e na Região dos Lagos.</p>
+        </div>
+        <div class="contact-grid">
+          <ul class="contact-list">
+            <li>
+              <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+              <div><strong>Endereço</strong><span>R. Cento e Cinqüenta e Nove, LT 14<br />Ponta Negra, Maricá - RJ · 24922-135</span></div>
+            </li>
+            <li>
+              <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+              <div><strong>Horário de atendimento</strong><span>Todos os dias, das 08:00 às 22:00</span></div>
+            </li>
+            <li>
+              <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+              <div><strong>Telefone / WhatsApp</strong><a href="https://wa.me/5521970053817" target="_blank" rel="noopener">(21) 97005-3817</a></div>
+            </li>
+            <li>
+              <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span>
+              <div><strong>Instagram</strong><a href="https://www.instagram.com/casadevidropn" target="_blank" rel="noopener">@casadevidropn</a></div>
+            </li>
+          </ul>
+          <div class="map-card">
+            <img src="assets/foto28.jpg" alt="Fachada da Casa de Vidro Eventos vista da rua, com o letreiro, o número 159 e o mar ao fundo" loading="lazy" />
+            <div class="map-cta">
+              <a class="btn btn-wa" href="https://www.google.com/maps/search/?api=1&amp;query=Casa+de+Vidro+Eventos,+R.+Cento+e+Cinq%C3%BCenta+e+Nove,+LT+14,+Ponta+Negra,+Maric%C3%A1+-+RJ,+24922-135" target="_blank" rel="noopener">Como chegar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site">
+      <div class="wrap">
+        <img class="foot-logo" src="assets/logo.png" alt="" />
+        <p><strong>Casa de Vidro Eventos</strong> · Ponta Negra, Maricá - RJ</p>
+        <p>Casamentos, aniversários e confraternizações de frente para o mar.</p>
+        <div class="owner-area">
+          <button class="owner-toggle" type="button" id="ownerToggle" aria-expanded="false" aria-controls="ownerPanel">Área do dono</button>
+          <div class="owner-panel" id="ownerPanel" hidden>
+            <form class="owner-login" id="ownerLoginForm" novalidate>
+              <div class="owner-field">
+                <label for="ownerLogin">Login</label>
+                <input type="text" id="ownerLogin" name="login" autocomplete="username" autocapitalize="none" />
+              </div>
+              <div class="owner-field">
+                <label for="ownerPassword">Senha</label>
+                <input type="password" id="ownerPassword" name="password" autocomplete="current-password" />
+              </div>
+              <p class="owner-error" id="ownerError" role="alert" hidden>Login ou senha incorretos</p>
+              <button class="btn-owner owner-enter" type="submit">Entrar</button>
+            </form>
+            <div class="owner-content" id="ownerContent" hidden>
+              <p>Aqui o dono acompanha quantas pessoas visitaram o site. É só tocar num período abaixo para ver os números — o painel do contador pede o login do dono.</p>
+              <a class="btn-owner" href="https://casadevidro.goatcounter.com/" target="_blank" rel="noopener">Ver visitas do site</a>
+              <div class="owner-periods">
+                <a class="btn-owner" href="https://casadevidro.goatcounter.com/?hl-period=day" target="_blank" rel="noopener">Hoje</a>
+                <a class="btn-owner" href="https://casadevidro.goatcounter.com/?hl-period=week" target="_blank" rel="noopener">Esta semana</a>
+                <a class="btn-owner" href="https://casadevidro.goatcounter.com/?hl-period=month" target="_blank" rel="noopener">Este mês</a>
+                <a class="btn-owner" href="https://casadevidro.goatcounter.com/?hl-period=year" target="_blank" rel="noopener">Este ano</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/5521970053817?text=Ol%C3%A1!%20Quero%20pedir%20um%20or%C3%A7amento%20para%20um%20evento%20na%20Casa%20de%20Vidro%20Eventos." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+    </a>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+      <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Fechar">✕</button>
+      <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Foto anterior">‹</button>
+      <img id="lbImg" src="assets/foto20.jpg" alt="" />
+      <p id="lbCap"></p>
+      <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Próxima foto">›</button>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+        var WA = "https://wa.me/5521970053817";
+
+        /* ---------- Escolha do tipo de festa ---------- */
+        var PARTIES = {
+          casamento: {
+            label: "Casamento",
+            img: "assets/foto23.jpg",
+            alt: "Mesa de casamento em azul e branco no salão fechado",
+            title: "Casamento",
+            desc: "Diga “sim” com o mar de testemunha. A recepção acontece no salão fechado climatizado, a noiva se arruma na casa — maquiagem, fotos e calma — e depois da festa é só ficar e dormir, sem pressa de ir embora.",
+            namesLabel: "Nome dos noivos",
+            namesPlaceholder: "Ex.: Ana & Pedro",
+            line: "convidam você para celebrar com eles"
+          },
+          aniversario: {
+            label: "Aniversário",
+            img: "assets/foto27.jpg",
+            alt: "Festa de aniversário em tons de rosa montada no salão fechado",
+            title: "Aniversário",
+            desc: "Aniversário com cara de festa de verdade: mesa de doces caprichada no salão, piscina liberada para a turma, pula-pula para as crianças e o pôr do sol de Ponta Negra de presente. Você escolhe o tema — o cenário a gente já tem.",
+            namesLabel: "Nome do(a) aniversariante",
+            namesPlaceholder: "Ex.: Helena, 6 anos",
+            line: "convida você para comemorar"
+          },
+          confraternizacao: {
+            label: "Confraternização",
+            img: "assets/foto02.jpg",
+            alt: "Campo de areia com rede e a área externa do salão aberto",
+            title: "Confraternização",
+            desc: "Junte a empresa, a família ou a turma no salão aberto: churrasco na área gourmet, futevôlei no campo de areia, piscina de frente para o mar e espaço de sobra para todo mundo ficar à vontade o dia inteiro.",
+            namesLabel: "Nome do grupo ou da empresa",
+            namesPlaceholder: "Ex.: Equipe Drogaria Super Fácil",
+            line: "convida você para essa confraternização"
+          }
+        };
+        var BIRTHDAY_GALLERIES = {
+          adulto: [
+            { img: "assets/foto06.jpg", alt: "Mesa de aniversário decorada com girassóis e bolo", cap: "Mesa de aniversário com girassóis" },
+            { img: "assets/foto27.jpg", alt: "Festa de aniversário em tons de rosa montada no salão fechado", cap: "Festa de aniversário montada no salão fechado" },
+            { img: "assets/foto46.jpg", alt: "Festa de 15 anos decorada em azul e dourado na área externa", cap: "Festa de 15 anos em azul e dourado na área externa" },
+            { img: "assets/foto48.jpg", alt: "Mesa do bolo da festa de 15 anos decorada em azul e dourado", cap: "Mesa do bolo da festa de 15 anos, em azul e dourado" },
+            { img: "assets/foto50.jpg", alt: "Parede verde do salão fechado com o número 50 luminoso", cap: "Parede verde do salão fechado com o número 50 luminoso" },
+            { img: "assets/foto92.jpg", alt: "Bar branco montado na área externa com garrafas coloridas de bebidas sobre o balcão", cap: "Bar montado na área externa para a festa de 30 anos" },
+            { img: "assets/foto93.jpg", alt: "Entrada de vidro do salão decorada com arco de balões coloridos, com o painel da festa de 30 anos e o 30 em neon ao fundo", cap: "Entrada do salão com arco de balões, festa de 30 anos" },
+            { img: "assets/foto94.jpg", alt: "Mesa do bolo da festa de 30 anos com o arco de balões coloridos, o 30 em neon e a casinha rosa decorativa", cap: "Mesa do bolo da festa de 30 anos, com o arco de balões coloridos e a casinha rosa" },
+            { img: "assets/foto95.jpg", alt: "Salão fechado com mesas redondas de toalhas coloridas e cadeiras brancas, com o painel da festa de 30 anos ao fundo", cap: "Salão com mesas coloridas montadas para a festa de 30 anos" },
+            { img: "assets/foto96.jpg", alt: "Bolo colorido com o topo 'De repente 30' em close, cercado de doces em forminhas de flores", cap: "Bolo 'De repente 30' em close, com os doces ao redor" },
+            { img: "assets/foto97.jpg", alt: "Bolo colorido da festa de 30 anos sobre a mesa de doces, com o 30 em neon aceso ao fundo", cap: "Bolo da festa de 30 anos na mesa, com o 30 em neon ao fundo" },
+            { img: "assets/foto98.jpg", alt: "Painel da festa de 30 anos em plano amplo, com o arco de balões, a mesa do bolo, os doces e a casinha rosa", cap: "Painel da festa de 30 anos em plano amplo, com a mesa do bolo e a casinha rosa" },
+            { img: "assets/foto99.jpg", alt: "Painel da festa de 30 anos visto de frente, com arco de balões coloridos, o 30 em neon, a mesa do bolo e a casinha rosa", cap: "Painel da festa de 30 anos de frente, com a mesa do bolo e a casinha rosa" },
+            { img: "assets/foto107.jpg", alt: "Terraço externo de piso de pedra montado com mesas redondas de toalha azul, cadeiras brancas e o mar ao fundo", cap: "Terraço externo montado com mesas de toalha azul e o mar ao fundo" }
+          ],
+          infantil: [
+            { img: "assets/foto72.jpg", alt: "Painel de festa infantil com a mesa do bolo e os cilindros decorados no salão fechado", cap: "Painel de festa infantil com a mesa do bolo e os cilindros decorados no salão fechado" },
+            { img: "assets/foto73.jpg", alt: "Estante de madeira com as lembrancinhas da festa infantil", cap: "Estante de madeira com as lembrancinhas da festa infantil" },
+            { img: "assets/foto74.jpg", alt: "Cupcakes e doces da festa infantil em close, com toppers dos personagens", cap: "Cupcakes e doces da festa infantil, em close" },
+            { img: "assets/foto75.jpg", alt: "Bolo de aniversário de dois andares com granulados coloridos, em close", cap: "Bolo de aniversário da festa infantil, em close" },
+            { img: "assets/foto76.jpg", alt: "Painel da festa infantil em plano aberto, com as estantes de lembrancinhas e o salão fechado ao redor", cap: "Painel da festa infantil em plano aberto, mostrando o salão fechado" },
+            { img: "assets/foto77.jpg", alt: "Mesa do bolo rosa de festa infantil de 1 ano com tema de cerejinha, balões e painel de madeira no salão fechado", cap: "Festa infantil de 1 ano com tema de cerejinha, mesa do bolo rosa no salão fechado" },
+            { img: "assets/foto79.jpg", alt: "Festa infantil com tema jardim encantado, borboleta luminosa dourada, banquinho branco e mesa de doces no salão fechado", cap: "Festa infantil com tema jardim encantado, borboleta luminosa e banquinho branco no salão fechado" },
+            { img: "assets/foto82.jpg", alt: "Letras BABY com balões brancos na borda da piscina, decoração de chá de bebê com vista para o mar", cap: "Chá de bebê na borda da piscina, com as letras BABY e balões brancos" },
+            { img: "assets/foto84.jpg", alt: "Doces da festa infantil jardim encantado sobre cilindros rosas com abelhinha, flores gigantes e painel de borboletas", cap: "Doces da festa infantil jardim encantado, nos cilindros rosas com abelhinha" },
+            { img: "assets/foto85.jpg", alt: "Bolo de andares da festa infantil jardim encantado sobre cilindros rosas, com a borboleta luminosa dourada e o banquinho branco", cap: "Bolo da festa infantil jardim encantado, com a borboleta luminosa e o banquinho branco" },
+            { img: "assets/foto86.jpg", alt: "Festa infantil jardim encantado vista de outro ângulo, com o bolo, os cilindros rosas e o arco de balões coloridos", cap: "Festa infantil jardim encantado em outro ângulo, com o arco de balões" },
+            { img: "assets/foto87.jpg", alt: "Salão fechado com mesas redondas de toalha rosa, cadeiras brancas e centros de mesa com balões", cap: "Salão fechado com mesas de toalha rosa da festa de 1 ano" },
+            { img: "assets/foto88.jpg", alt: "Lembrancinha personalizada da festa infantil de 1 ano em close, com laço rosa sobre a mesa de toalha rosa", cap: "Lembrancinha personalizada da festa infantil sobre a mesa rosa, em close" }
+          ]
+        };
+        var WEDDING_GALLERY = [
+          { img: "assets/foto100.jpg", alt: "Cerimônia de casamento montada na areia da praia, com cadeiras brancas, cestos de flores e o altar de frente para o mar", cap: "Cerimônia de casamento montada na areia da praia, de frente para o mar" },
+          { img: "assets/foto105.jpg", alt: "Altar de casamento na areia da praia em plano próximo, com aparador de madeira cercado por guirlanda de flores e o mar ao fundo", cap: "Altar de casamento na praia em plano próximo, com aparador de madeira e guirlanda de flores" },
+          { img: "assets/foto83.jpg", alt: "Cerimônia de casamento montada no salão fechado, com cadeiras brancas, mesa do bolo e painéis em arco ao fundo", cap: "Cerimônia de casamento montada no salão fechado, com cadeiras brancas e painéis em arco" },
+          { img: "assets/foto89.jpg", alt: "Altar de casamento no salão fechado, com pergolado de madeira e cortinas brancas, aparador de madeira e a ponta do tapete vermelho com almofadas", cap: "Altar de casamento no salão fechado, com pergolado de madeira, cortinas brancas, aparador e tapete vermelho" },
+          { img: "assets/foto90.jpg", alt: "Altar de casamento em plano próximo, com pergolado de madeira e cortinas brancas, aparador de madeira e almofadas brancas sobre o tapete vermelho", cap: "Altar de casamento em plano próximo, com o aparador de madeira e as almofadas brancas sobre o tapete vermelho" },
+          { img: "assets/foto101.jpg", alt: "Salão fechado montado para recepção de casamento, com mesas redondas de toalha clara, centros de flores e guardanapos vermelhos", cap: "Salão fechado montado para recepção de casamento, com mesas redondas de toalha clara e guardanapos vermelhos" },
+          { img: "assets/foto102.jpg", alt: "Recepção de casamento no salão fechado, com o buffet de madeira decorado com folhas verdes, flores e lâmpadas penduradas", cap: "Recepção de casamento com o buffet decorado com folhas e lâmpadas penduradas" },
+          { img: "assets/foto103.jpg", alt: "Salão fechado montado para recepção de casamento visto de outro ângulo, com mesas redondas postas e a parede verde ao fundo", cap: "Salão fechado montado para recepção de casamento, em outro ângulo, com a parede verde ao fundo" },
+          { img: "assets/foto23.jpg", alt: "Mesa de casamento decorada em azul e branco com bolo de andares", cap: "Mesa de casamento em azul e branco no salão fechado" },
+          { img: "assets/foto56.jpg", alt: "Mesa posta de casamento em azul, com taças azuis e a mesa do bolo ao fundo", cap: "Mesa posta de casamento em azul, com a mesa do bolo ao fundo" },
+          { img: "assets/foto60.jpg", alt: "Mesa posta com toalha azul, taças azuis e centro de flores brancas", cap: "Mesa posta em azul, outro ângulo" }
+        ];
+        var GATHERING_GALLERY = [
+          { img: "assets/foto02.jpg", alt: "Campo de areia com rede, cercado de gramado", cap: "Campo de areia para futevôlei" },
+          { img: "assets/foto08.jpg", alt: "Churrasqueira embutida e fogão da área gourmet", cap: "Churrasqueira da área gourmet, no salão aberto" },
+          { img: "assets/foto70.jpg", alt: "Área gourmet interna com piso de pedra, balcão e bar de apoio", cap: "Área gourmet interna, com balcão e bar de apoio" },
+          { img: "assets/foto25.jpg", alt: "Mesa de buffet com rechauds e panelas elétricas", cap: "Mesa de buffet no salão fechado" },
+          { img: "assets/foto57.jpg", alt: "Buffet completo com rechauds e pilhas de pratos no salão fechado", cap: "Buffet completo com rechauds no salão fechado" },
+          { img: "assets/foto61.jpg", alt: "Suqueira de água aromatizada com limão e hortelã sobre o carrinho de bebidas", cap: "Suqueira de água aromatizada no carrinho de bebidas" },
+          { img: "assets/foto106.jpg", alt: "Estrutura de DJ montada no pátio da piscina, com caixas de som, torres de iluminação e o mar ao fundo", cap: "Estrutura de DJ montada na área da piscina, com o mar ao fundo" },
+          { img: "assets/foto20.jpg", alt: "Piscina com espreguiçadeiras brancas e o mar ao fundo", cap: "Piscina com espreguiçadeiras de frente para o mar" }
+        ];
+        var currentType = "casamento";
+        var currentSub = "adulto";
+
+        var partyImg = document.getElementById("partyImg");
+        var partyTitle = document.getElementById("partyTitle");
+        var partyDesc = document.getElementById("partyDesc");
+        var partyPhoto = document.getElementById("partyPhoto");
+        var partySubtabs = document.getElementById("partySubtabs");
+        var partyGallery = document.getElementById("partyGallery");
+        var subtabs = Array.prototype.slice.call(document.querySelectorAll(".party-subtab"));
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(".party-tab"));
+        var pills = Array.prototype.slice.call(document.querySelectorAll(".type-pill"));
+
+        var fNames = document.getElementById("fNames");
+        var fDate = document.getElementById("fDate");
+        var fGuests = document.getElementById("fGuests");
+        var namesLabel = document.getElementById("namesLabel");
+        var pvKind = document.getElementById("pvKind");
+        var pvNames = document.getElementById("pvNames");
+        var pvLine = document.getElementById("pvLine");
+        var pvWhen = document.getElementById("pvWhen");
+        var pvGuests = document.getElementById("pvGuests");
+        var waSend = document.getElementById("waSend");
+
+        function fmtDate(val) {
+          if (!val) return null;
+          var parts = val.split("-");
+          if (parts.length !== 3) return null;
+          var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+          if (isNaN(d.getTime())) return null;
+          try {
+            return new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(d);
+          } catch (e) {
+            return parts[2] + "/" + parts[1] + "/" + parts[0];
+          }
+        }
+
+        function updateInvite() {
+          var p = PARTIES[currentType];
+          var names = fNames.value.trim();
+          var dateTxt = fmtDate(fDate.value);
+          var guests = fGuests.value.trim();
+          pvKind.textContent = p.label;
+          pvNames.textContent = names || p.namesPlaceholder.replace("Ex.: ", "");
+          pvLine.textContent = p.line;
+          pvWhen.textContent = dateTxt || "Escolha a data da festa";
+          pvGuests.textContent = guests ? "≈ " + guests + " convidados" : "";
+
+          var msg = "Olá! Montei meu convite no site da Casa de Vidro Eventos e quero consultar a disponibilidade e os valores desta data:\n" +
+            "• Tipo de festa: " + p.label + (currentType === "aniversario" ? (currentSub === "infantil" ? " (infantil)" : " (adulto)") : "") + "\n" +
+            "• Nome(s): " + (names || "—") + "\n" +
+            "• Data: " + (dateTxt || "a combinar") + "\n" +
+            "• Convidados: " + (guests ? "aprox. " + guests : "a definir") + "\n" +
+            "A data está livre? Obrigado(a)!";
+          waSend.href = WA + "?text=" + encodeURIComponent(msg);
+        }
+
+        function syncSubtabs() {
+          subtabs.forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-sub") === currentSub ? "true" : "false"); });
+        }
+
+        function renderPartyGallery(items) {
+          var galItems = items.map(function (it) { return { full: it.img, cap: it.cap }; });
+          partyGallery.innerHTML = "";
+          items.forEach(function (it, j) {
+            var fig = document.createElement("figure");
+            fig.setAttribute("tabindex", "0");
+            fig.setAttribute("role", "button");
+            fig.setAttribute("aria-label", "Ampliar foto: " + it.cap);
+            var img = document.createElement("img");
+            img.src = it.img;
+            img.alt = it.alt;
+            img.loading = "lazy";
+            var cap = document.createElement("figcaption");
+            cap.textContent = it.cap;
+            fig.appendChild(img);
+            fig.appendChild(cap);
+            fig.addEventListener("click", function () { openLb(galItems, j); });
+            fig.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(galItems, j); } });
+            partyGallery.appendChild(fig);
+          });
+        }
+
+        subtabs.forEach(function (b) {
+          b.addEventListener("click", function () {
+            currentSub = b.getAttribute("data-sub");
+            syncSubtabs();
+            renderPartyGallery(BIRTHDAY_GALLERIES[currentSub]);
+            updateInvite();
+          });
+        });
+
+        function setType(type, fromChooser) {
+          var prevType = currentType;
+          currentType = type;
+          var p = PARTIES[type];
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("data-party") === type ? "true" : "false"); });
+          pills.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-type") === type ? "true" : "false"); });
+          if (fromChooser) {
+            partyPhoto.hidden = true;
+            partyGallery.hidden = false;
+            if (type === "aniversario") {
+              if (prevType !== "aniversario") { currentSub = "adulto"; syncSubtabs(); }
+              partySubtabs.hidden = false;
+              renderPartyGallery(BIRTHDAY_GALLERIES[currentSub]);
+            } else {
+              partySubtabs.hidden = true;
+              renderPartyGallery(type === "casamento" ? WEDDING_GALLERY : GATHERING_GALLERY);
+            }
+            partyTitle.textContent = p.title;
+            partyDesc.textContent = p.desc;
+          }
+          namesLabel.textContent = p.namesLabel;
+          fNames.placeholder = p.namesPlaceholder;
+          updateInvite();
+        }
+
+        tabs.forEach(function (t) {
+          t.addEventListener("click", function () { setType(t.getAttribute("data-party"), true); });
+        });
+        pills.forEach(function (b) {
+          b.addEventListener("click", function () { setType(b.getAttribute("data-type"), true); });
+        });
+        document.getElementById("partyCta").addEventListener("click", function () {
+          setType(currentType, true);
+          document.getElementById("convite").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        [fNames, fDate, fGuests].forEach(function (el) {
+          el.addEventListener("input", updateInvite);
+          el.addEventListener("change", updateInvite);
+        });
+        document.getElementById("inviteForm").addEventListener("submit", function (e) { e.preventDefault(); });
+
+        var today = new Date();
+        var iso = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
+        fDate.min = iso;
+        setType("casamento", true);
+
+        /* ---------- Lightbox ---------- */
+        var figures = Array.prototype.slice.call(document.querySelectorAll("figure[data-full]"));
+        var lb = document.getElementById("lightbox");
+        var lbImg = document.getElementById("lbImg");
+        var lbCap = document.getElementById("lbCap");
+        var staticItems = figures.map(function (f) {
+          return { full: f.getAttribute("data-full"), cap: f.getAttribute("data-cap") || "" };
+        });
+        var lbItems = staticItems;
+        var idx = 0;
+        function show(i) {
+          idx = (i + lbItems.length) % lbItems.length;
+          var it = lbItems[idx];
+          lbImg.src = it.full;
+          lbImg.alt = it.cap;
+          lbCap.textContent = it.cap;
+        }
+        function openLb(items, i) {
+          lbItems = items;
+          show(i);
+          lb.classList.add("open");
+          document.body.style.overflow = "hidden";
+        }
+        figures.forEach(function (f, i) {
+          f.setAttribute("tabindex", "0");
+          f.setAttribute("role", "button");
+          f.setAttribute("aria-label", "Ampliar foto: " + (f.getAttribute("data-cap") || ""));
+          f.addEventListener("click", function () { openLb(staticItems, i); });
+          f.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(staticItems, i); } });
+        });
+        function closeLb() { lb.classList.remove("open"); document.body.style.overflow = ""; }
+        document.getElementById("lbClose").addEventListener("click", closeLb);
+        document.getElementById("lbPrev").addEventListener("click", function () { show(idx - 1); });
+        document.getElementById("lbNext").addEventListener("click", function () { show(idx + 1); });
+        lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+        document.addEventListener("keydown", function (e) {
+          if (!lb.classList.contains("open")) return;
+          if (e.key === "Escape") closeLb();
+          if (e.key === "ArrowLeft") show(idx - 1);
+          if (e.key === "ArrowRight") show(idx + 1);
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var EXPECTED = "bc904fb2a3a7bfb39272a1b8d0242957a531a5653fba5a0d6c8ce217612c9a80";
+        var toggle = document.getElementById("ownerToggle");
+        var panel = document.getElementById("ownerPanel");
+        var form = document.getElementById("ownerLoginForm");
+        var content = document.getElementById("ownerContent");
+        var loginInput = document.getElementById("ownerLogin");
+        var passwordInput = document.getElementById("ownerPassword");
+        var errorMsg = document.getElementById("ownerError");
+        if (!toggle || !panel || !form || !content) return;
+        function resetToLogin() {
+          form.hidden = false;
+          content.hidden = true;
+          if (errorMsg) errorMsg.hidden = true;
+          if (passwordInput) passwordInput.value = "";
+        }
+        toggle.addEventListener("click", function () {
+          var willOpen = panel.hidden;
+          if (!willOpen) resetToLogin();
+          panel.hidden = !willOpen;
+          toggle.setAttribute("aria-expanded", String(willOpen));
+          if (willOpen && loginInput) {
+            setTimeout(function () { loginInput.focus(); }, 50);
+          }
+        });
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var login = (loginInput ? loginInput.value : "").trim().toLowerCase();
+          var password = passwordInput ? passwordInput.value : "";
+          var combo = login + ":" + password;
+          function fail() {
+            if (errorMsg) errorMsg.hidden = false;
+            if (passwordInput) { passwordInput.value = ""; passwordInput.focus(); }
+          }
+          if (!window.crypto || !crypto.subtle || !window.TextEncoder) { fail(); return; }
+          var data = new TextEncoder().encode(combo);
+          crypto.subtle.digest("SHA-256", data).then(function (buf) {
+            var bytes = new Uint8Array(buf);
+            var hex = "";
+            for (var i = 0; i < bytes.length; i++) {
+              hex += ("0" + bytes[i].toString(16)).slice(-2);
+            }
+            if (hex === EXPECTED) {
+              if (errorMsg) errorMsg.hidden = true;
+              if (passwordInput) passwordInput.value = "";
+              form.hidden = true;
+              content.hidden = false;
+            } else {
+              fail();
+            }
+          }).catch(function () { fail(); });
+        });
+      })();
+    </script>
+    <script data-goatcounter="https://casadevidro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
